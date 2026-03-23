@@ -1,0 +1,6896 @@
+{
+  "meta": {
+    "name": "seed-finance-large",
+    "description": "Massa ampla e bruta para testar dashboard, analytics, calendar, planning, wishlist, goals e debts.",
+    "range": {
+      "from": "2024-07",
+      "to": "2026-04"
+    }
+  },
+  "cards": [
+    {
+      "key": "nubank_mk",
+      "name": "Nubank",
+      "person": "mk",
+      "color": "#820AD1",
+      "dueDay": 10,
+      "closingDay": 3
+    },
+    {
+      "key": "nubank_ange",
+      "name": "Nubank",
+      "person": "ange",
+      "color": "#820AD1",
+      "dueDay": 15,
+      "closingDay": 8
+    },
+    {
+      "key": "digio_mk",
+      "name": "Digio",
+      "person": "mk",
+      "color": "#0066FF",
+      "dueDay": 20,
+      "closingDay": 13
+    },
+    {
+      "key": "pan_ange",
+      "name": "Banco Pan",
+      "person": "ange",
+      "color": "#FF6600",
+      "dueDay": 5,
+      "closingDay": 28
+    },
+    {
+      "key": "inter_casal",
+      "name": "Inter",
+      "person": "casa",
+      "color": "#FF7A00",
+      "dueDay": 22,
+      "closingDay": 15
+    }
+  ],
+  "templates": [
+    {
+      "name": "Aluguel",
+      "amount": 1850,
+      "category": "fixed",
+      "active": true,
+      "accountName": "Aluguel",
+      "dueDay": 5,
+      "beneficiary": "Edilene"
+    },
+    {
+      "name": "Condominio",
+      "amount": 430,
+      "category": "fixed",
+      "active": true,
+      "accountName": "Condominio",
+      "dueDay": 8,
+      "beneficiary": "Residencial Solar"
+    },
+    {
+      "name": "Energia",
+      "amount": 290,
+      "category": "fixed",
+      "active": true,
+      "accountName": "Luz",
+      "dueDay": 12,
+      "beneficiary": "Neoenergia"
+    },
+    {
+      "name": "Agua",
+      "amount": 98,
+      "category": "fixed",
+      "active": true,
+      "accountName": "Agua",
+      "dueDay": 17,
+      "beneficiary": "Sabesp"
+    },
+    {
+      "name": "Internet",
+      "amount": 149.9,
+      "category": "fixed",
+      "active": true,
+      "accountName": "Internet",
+      "dueDay": 15,
+      "beneficiary": "Brisa Telecom"
+    },
+    {
+      "name": "Gas",
+      "amount": 78,
+      "category": "fixed",
+      "active": true,
+      "accountName": "Gas",
+      "dueDay": 21,
+      "beneficiary": "Ultragaz"
+    },
+    {
+      "name": "Academia mk",
+      "amount": 119.9,
+      "category": "fixed",
+      "active": true,
+      "accountName": "Academia",
+      "dueDay": 6,
+      "beneficiary": "Bluefit"
+    },
+    {
+      "name": "Academia ange",
+      "amount": 109.9,
+      "category": "fixed",
+      "active": true,
+      "accountName": "Academia",
+      "dueDay": 6,
+      "beneficiary": "Bluefit"
+    },
+    {
+      "name": "Seguro carro",
+      "amount": 230,
+      "category": "fixed",
+      "active": true,
+      "accountName": "Seguro",
+      "dueDay": 25,
+      "beneficiary": "Porto"
+    },
+    {
+      "name": "Nubank mk",
+      "amount": 1450,
+      "category": "cards",
+      "active": true,
+      "cardKey": "nubank_mk",
+      "person": "mk"
+    },
+    {
+      "name": "Nubank ange",
+      "amount": 980,
+      "category": "cards",
+      "active": true,
+      "cardKey": "nubank_ange",
+      "person": "ange"
+    },
+    {
+      "name": "Digio mk",
+      "amount": 520,
+      "category": "cards",
+      "active": true,
+      "cardKey": "digio_mk",
+      "person": "mk"
+    },
+    {
+      "name": "Banco Pan ange",
+      "amount": 340,
+      "category": "cards",
+      "active": true,
+      "cardKey": "pan_ange",
+      "person": "ange"
+    },
+    {
+      "name": "Inter casa",
+      "amount": 760,
+      "category": "cards",
+      "active": true,
+      "cardKey": "inter_casal",
+      "person": "casa"
+    },
+    {
+      "name": "Emprestimo pessoal",
+      "amount": 420,
+      "category": "loans",
+      "active": true,
+      "lenderType": "person",
+      "lenderName": "Tio Carlos",
+      "totalInstallments": 24,
+      "remainingInstallments": 15,
+      "startMonthKey": "2025-01",
+      "remainingBalance": 5630,
+      "monthlyInterestRate": 2.1,
+      "dueDay": 11,
+      "beneficiary": "Tio Carlos"
+    },
+    {
+      "name": "Financiamento moto",
+      "amount": 690,
+      "category": "loans",
+      "active": true,
+      "lenderType": "other",
+      "lenderName": "Banco Itau",
+      "totalInstallments": 48,
+      "remainingInstallments": 32,
+      "startMonthKey": "2024-09",
+      "remainingBalance": 18450,
+      "monthlyInterestRate": 1.32,
+      "dueDay": 14,
+      "beneficiary": "Banco Itau"
+    },
+    {
+      "name": "Notebook studio",
+      "amount": 290,
+      "category": "loans",
+      "active": true,
+      "lenderType": "card",
+      "lenderCardKey": "nubank_mk",
+      "totalInstallments": 18,
+      "remainingInstallments": 11,
+      "startMonthKey": "2025-08",
+      "remainingBalance": 2280,
+      "monthlyInterestRate": 2.9,
+      "dueDay": 10,
+      "beneficiary": "Loja Tech"
+    },
+    {
+      "name": "Reforma cozinha",
+      "amount": 510,
+      "category": "loans",
+      "active": true,
+      "lenderType": "other",
+      "lenderName": "Construcard",
+      "totalInstallments": 30,
+      "remainingInstallments": 18,
+      "startMonthKey": "2025-06",
+      "remainingBalance": 7950,
+      "monthlyInterestRate": 1.75,
+      "dueDay": 18,
+      "beneficiary": "Leroy Merlin"
+    },
+    {
+      "name": "Uber",
+      "amount": 0,
+      "category": "variable",
+      "active": true,
+      "note": "Transporte por app"
+    },
+    {
+      "name": "Mercado",
+      "amount": 0,
+      "category": "variable",
+      "active": true,
+      "note": "Compras de casa"
+    },
+    {
+      "name": "Delivery",
+      "amount": 0,
+      "category": "variable",
+      "active": true,
+      "note": "iFood e similares"
+    },
+    {
+      "name": "Farmacia",
+      "amount": 0,
+      "category": "variable",
+      "active": true,
+      "note": "Remedios e higiene"
+    },
+    {
+      "name": "Combustivel",
+      "amount": 0,
+      "category": "variable",
+      "active": true,
+      "note": "Carro e moto"
+    },
+    {
+      "name": "Pets",
+      "amount": 0,
+      "category": "variable",
+      "active": true,
+      "note": "Racao e cuidados"
+    },
+    {
+      "name": "Lazer",
+      "amount": 0,
+      "category": "variable",
+      "active": true,
+      "note": "Cinema, passeios e saidas"
+    },
+    {
+      "name": "Casa",
+      "amount": 0,
+      "category": "variable",
+      "active": true,
+      "note": "Pequenos itens e manutencao"
+    }
+  ],
+  "incomeTemplates": [
+    {
+      "name": "Salario mk",
+      "amount": 6200,
+      "person": "mk",
+      "active": true,
+      "startMonthKey": "2024-07"
+    },
+    {
+      "name": "Salario ange",
+      "amount": 4800,
+      "person": "ange",
+      "active": true,
+      "startMonthKey": "2024-07"
+    },
+    {
+      "name": "Freelance mk",
+      "amount": 950,
+      "person": "mk",
+      "active": true,
+      "startMonthKey": "2025-03",
+      "note": "Projeto recorrente"
+    },
+    {
+      "name": "Aluguel studio",
+      "amount": 700,
+      "person": "casa",
+      "active": true,
+      "startMonthKey": "2025-01",
+      "note": "Receita de aluguel"
+    },
+    {
+      "name": "Comissao ange",
+      "amount": 650,
+      "person": "ange",
+      "active": true,
+      "startMonthKey": "2025-09",
+      "note": "Comissao media mensal"
+    }
+  ],
+  "spendingLimits": [
+    {
+      "name": "Mercado familia",
+      "amount": 1800,
+      "templateName": "Mercado",
+      "alertAt": 80
+    },
+    {
+      "name": "Delivery casal",
+      "amount": 520,
+      "templateName": "Delivery",
+      "alertAt": 72
+    },
+    {
+      "name": "Mobilidade",
+      "amount": 2600,
+      "category": "variable",
+      "alertAt": 78
+    },
+    {
+      "name": "Total cartoes",
+      "amount": 4300,
+      "category": "cards",
+      "alertAt": 85
+    },
+    {
+      "name": "Lazer do mes",
+      "amount": 900,
+      "templateName": "Lazer",
+      "alertAt": 75
+    },
+    {
+      "name": "Pets",
+      "amount": 650,
+      "templateName": "Pets",
+      "alertAt": 80
+    }
+  ],
+  "categoryBudgets": [
+    {
+      "category": "cards",
+      "monthlyAmount": 4300,
+      "active": true,
+      "note": "Meta de faturas totais do casal"
+    },
+    {
+      "category": "fixed",
+      "monthlyAmount": 3600,
+      "active": true,
+      "note": "Contas da casa e assinaturas"
+    },
+    {
+      "category": "loans",
+      "monthlyAmount": 2600,
+      "active": true,
+      "note": "Parcelas e financiamentos ativos"
+    },
+    {
+      "category": "variable",
+      "monthlyAmount": 3400,
+      "active": true,
+      "note": "Mercado, lazer, mobilidade e extras"
+    }
+  ],
+  "envelopes": [
+    {
+      "name": "Mercado do mes",
+      "monthlyAllocation": 1800,
+      "templateName": "Mercado",
+      "active": true,
+      "note": "Compras de casa e feira"
+    },
+    {
+      "name": "Mobilidade",
+      "monthlyAllocation": 650,
+      "templateName": "Uber",
+      "active": true,
+      "note": "Uber e deslocamentos urbanos"
+    },
+    {
+      "name": "Delivery",
+      "monthlyAllocation": 520,
+      "templateName": "Delivery",
+      "active": true,
+      "note": "Pedidos fora da rotina"
+    },
+    {
+      "name": "Lazer casal",
+      "monthlyAllocation": 900,
+      "templateName": "Lazer",
+      "active": true,
+      "note": "Saidas, cinema e passeios"
+    },
+    {
+      "name": "Reserva flex",
+      "monthlyAllocation": 700,
+      "active": true,
+      "note": "Buffer para imprevistos pequenos"
+    }
+  ],
+  "wishlist": [
+    {
+      "name": "iPhone 16 Pro",
+      "estimatedPrice": 8499,
+      "priority": "high",
+      "notes": "Trocar o celular do mk",
+      "createdAt": "2024-08",
+      "purchased": false
+    },
+    {
+      "name": "Airfryer Philips",
+      "estimatedPrice": 649,
+      "priority": "high",
+      "notes": "A antiga esta falhando",
+      "createdAt": "2024-09",
+      "purchased": true
+    },
+    {
+      "name": "Sofa retratil",
+      "estimatedPrice": 3400,
+      "priority": "medium",
+      "notes": "Sala nova",
+      "createdAt": "2024-11",
+      "purchased": false
+    },
+    {
+      "name": "TV 65 OLED",
+      "estimatedPrice": 5899,
+      "priority": "medium",
+      "notes": "Atualizar sala",
+      "createdAt": "2025-01",
+      "purchased": false
+    },
+    {
+      "name": "Cadeira ergonomica",
+      "estimatedPrice": 1890,
+      "priority": "high",
+      "notes": "Home office",
+      "createdAt": "2025-02",
+      "purchased": false
+    },
+    {
+      "name": "Lavadora nova",
+      "estimatedPrice": 2750,
+      "priority": "medium",
+      "notes": "Area de servico",
+      "createdAt": "2025-05",
+      "purchased": false
+    },
+    {
+      "name": "Viagem Argentina",
+      "estimatedPrice": 6200,
+      "priority": "medium",
+      "notes": "Ferias do casal",
+      "createdAt": "2025-06",
+      "purchased": false
+    },
+    {
+      "name": "Monitor 34 ultrawide",
+      "estimatedPrice": 2990,
+      "priority": "low",
+      "notes": "Setup mk",
+      "createdAt": "2025-08",
+      "purchased": false
+    },
+    {
+      "name": "Aspirador robo",
+      "estimatedPrice": 1599,
+      "priority": "low",
+      "notes": "Rotina da casa",
+      "createdAt": "2025-10",
+      "purchased": false
+    },
+    {
+      "name": "iPad Air",
+      "estimatedPrice": 5999,
+      "priority": "medium",
+      "notes": "Estudo e desenho",
+      "createdAt": "2025-11",
+      "purchased": false
+    },
+    {
+      "name": "Mesa de jantar",
+      "estimatedPrice": 2200,
+      "priority": "low",
+      "notes": "Sala",
+      "createdAt": "2026-01",
+      "purchased": false
+    },
+    {
+      "name": "Ar-condicionado quarto",
+      "estimatedPrice": 3100,
+      "priority": "high",
+      "notes": "Calor de verao",
+      "createdAt": "2026-03",
+      "purchased": false
+    }
+  ],
+  "savingsGoals": [
+    {
+      "name": "Reserva de emergencia",
+      "targetAmount": 40000,
+      "currentAmount": 16800,
+      "targetDate": "2026-12",
+      "notes": "Cobrir 8 meses de gasto"
+    },
+    {
+      "name": "Entrada apartamento",
+      "targetAmount": 120000,
+      "currentAmount": 34500,
+      "targetDate": "2028-06",
+      "notes": "Entrada de 20%"
+    },
+    {
+      "name": "Viagem internacional",
+      "targetAmount": 18000,
+      "currentAmount": 7600,
+      "targetDate": "2027-03",
+      "notes": "Portugal e Espanha"
+    },
+    {
+      "name": "Troca do carro",
+      "targetAmount": 55000,
+      "currentAmount": 12400,
+      "targetDate": "2027-12",
+      "notes": "Trocar hatch"
+    },
+    {
+      "name": "Reforma sala",
+      "targetAmount": 15000,
+      "currentAmount": 3200,
+      "targetDate": "2026-10",
+      "notes": "Pintura, marcenaria e iluminacao"
+    },
+    {
+      "name": "Fundo viagem curta",
+      "targetAmount": 4800,
+      "currentAmount": 4800,
+      "targetDate": "2025-11",
+      "notes": "Meta concluida para validar o badge Meta batida"
+    }
+  ],
+  "months": [
+    {
+      "year": 2024,
+      "month": 7,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1850,
+          "paid": true,
+          "paidAt": "2024-07-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 433,
+          "paid": true,
+          "paidAt": "2024-07-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 250,
+          "paid": true,
+          "paidAt": "2024-07-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 102,
+          "paid": true,
+          "paidAt": "2024-07-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 139.9,
+          "paid": true,
+          "paidAt": "2024-07-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 74,
+          "paid": true,
+          "paidAt": "2024-07-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2024-07-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2024-07-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 221,
+          "paid": true,
+          "paidAt": "2024-07-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 980,
+          "paid": true,
+          "paidAt": "2024-07-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 720,
+          "paid": true,
+          "paidAt": "2024-07-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 385,
+          "paid": true,
+          "paidAt": "2024-07-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 260,
+          "paid": true,
+          "paidAt": "2024-07-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 580,
+          "paid": true,
+          "paidAt": "2024-07-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2024-07-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2024-07-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2024-07-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2024-07-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 22.2,
+              "note": "Trabalho",
+              "date": "2024-07-05"
+            },
+            {
+              "amount": 29,
+              "note": "Shopping",
+              "date": "2024-07-12"
+            },
+            {
+              "amount": 43,
+              "note": "Centro",
+              "date": "2024-07-19"
+            }
+          ],
+          "paidAt": "2024-07-19"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 343.2,
+              "note": "Compra mensal",
+              "date": "2024-07-05"
+            },
+            {
+              "amount": 82,
+              "note": "Feira",
+              "date": "2024-07-12"
+            },
+            {
+              "amount": 143,
+              "note": "Reposicao",
+              "date": "2024-07-19"
+            }
+          ],
+          "paidAt": "2024-07-19"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 36,
+              "note": "Pizza",
+              "date": "2024-07-05"
+            },
+            {
+              "amount": 58,
+              "note": "Hamburguer",
+              "date": "2024-07-12"
+            },
+            {
+              "amount": 34,
+              "note": "Japones",
+              "date": "2024-07-19"
+            }
+          ],
+          "paidAt": "2024-07-19"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 69,
+              "note": "Remedios",
+              "date": "2024-07-05"
+            },
+            {
+              "amount": 24,
+              "note": "Higiene",
+              "date": "2024-07-12"
+            }
+          ],
+          "paidAt": "2024-07-12"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 214,
+              "note": "Carro",
+              "date": "2024-07-05"
+            },
+            {
+              "amount": 148,
+              "note": "Moto",
+              "date": "2024-07-12"
+            }
+          ],
+          "paidAt": "2024-07-12"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 154,
+              "note": "Racao",
+              "date": "2024-07-05"
+            },
+            {
+              "amount": 80,
+              "note": "Banho",
+              "date": "2024-07-12"
+            }
+          ],
+          "paidAt": "2024-07-12"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 155,
+              "note": "Cinema",
+              "date": "2024-07-05"
+            },
+            {
+              "amount": 72,
+              "note": "Barzinho",
+              "date": "2024-07-12"
+            },
+            {
+              "amount": 120,
+              "note": "Passeio",
+              "date": "2024-07-19"
+            }
+          ],
+          "paidAt": "2024-07-19"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 72,
+              "note": "Limpesa",
+              "date": "2024-07-05"
+            }
+          ],
+          "paidAt": "2024-07-05"
+        }
+      ],
+      "manualExpenses": [
+        {
+          "name": "Curso UX",
+          "amount": 420,
+          "category": "variable",
+          "paid": true,
+          "note": "Atualizacao profissional",
+          "paidAt": "2024-07-24"
+        }
+      ],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 55,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 8,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1850,
+          "paid": true,
+          "paidAt": "2024-08-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 436,
+          "paid": true,
+          "paidAt": "2024-08-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 257,
+          "paid": true,
+          "paidAt": "2024-08-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 92,
+          "paid": true,
+          "paidAt": "2024-08-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 139.9,
+          "paid": true,
+          "paidAt": "2024-08-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 75,
+          "paid": true,
+          "paidAt": "2024-08-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2024-08-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2024-08-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 218,
+          "paid": true,
+          "paidAt": "2024-08-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1053,
+          "paid": true,
+          "paidAt": "2024-08-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 779,
+          "paid": true,
+          "paidAt": "2024-08-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 361,
+          "paid": true,
+          "paidAt": "2024-08-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 352,
+          "paid": true,
+          "paidAt": "2024-08-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 647,
+          "paid": true,
+          "paidAt": "2024-08-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2024-08-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2024-08-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2024-08-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2024-08-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 25.8,
+              "note": "Trabalho",
+              "date": "2024-08-06"
+            },
+            {
+              "amount": 31.5,
+              "note": "Shopping",
+              "date": "2024-08-13"
+            },
+            {
+              "amount": 31,
+              "note": "Centro",
+              "date": "2024-08-20"
+            }
+          ],
+          "paidAt": "2024-08-20"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 346.5,
+              "note": "Compra mensal",
+              "date": "2024-08-06"
+            },
+            {
+              "amount": 100,
+              "note": "Feira",
+              "date": "2024-08-13"
+            },
+            {
+              "amount": 168,
+              "note": "Reposicao",
+              "date": "2024-08-20"
+            }
+          ],
+          "paidAt": "2024-08-20"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 42,
+              "note": "Pizza",
+              "date": "2024-08-06"
+            },
+            {
+              "amount": 63,
+              "note": "Hamburguer",
+              "date": "2024-08-13"
+            },
+            {
+              "amount": 42,
+              "note": "Japones",
+              "date": "2024-08-20"
+            }
+          ],
+          "paidAt": "2024-08-20"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 42,
+              "note": "Remedios",
+              "date": "2024-08-06"
+            },
+            {
+              "amount": 35,
+              "note": "Higiene",
+              "date": "2024-08-13"
+            }
+          ],
+          "paidAt": "2024-08-13"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 160,
+              "note": "Carro",
+              "date": "2024-08-06"
+            },
+            {
+              "amount": 162,
+              "note": "Moto",
+              "date": "2024-08-13"
+            }
+          ],
+          "paidAt": "2024-08-13"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 170,
+              "note": "Racao",
+              "date": "2024-08-06"
+            },
+            {
+              "amount": 98,
+              "note": "Banho",
+              "date": "2024-08-13"
+            }
+          ],
+          "paidAt": "2024-08-13"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 95,
+              "note": "Cinema",
+              "date": "2024-08-06"
+            },
+            {
+              "amount": 89,
+              "note": "Barzinho",
+              "date": "2024-08-13"
+            }
+          ],
+          "paidAt": "2024-08-13"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 84,
+              "note": "Limpesa",
+              "date": "2024-08-06"
+            }
+          ],
+          "paidAt": "2024-08-06"
+        }
+      ],
+      "manualExpenses": [],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 73,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Hora extra mk",
+          "amount": 400,
+          "person": "mk",
+          "note": "Horas extras no projeto principal"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 9,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1850,
+          "paid": true,
+          "paidAt": "2024-09-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 430,
+          "paid": true,
+          "paidAt": "2024-09-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 266,
+          "paid": true,
+          "paidAt": "2024-09-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 102,
+          "paid": true,
+          "paidAt": "2024-09-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 139.9,
+          "paid": true,
+          "paidAt": "2024-09-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 76,
+          "paid": true,
+          "paidAt": "2024-09-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2024-09-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2024-09-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 221,
+          "paid": true,
+          "paidAt": "2024-09-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1126,
+          "paid": true,
+          "paidAt": "2024-09-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 838,
+          "paid": true,
+          "paidAt": "2024-09-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 402,
+          "paid": true,
+          "paidAt": "2024-09-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 334,
+          "paid": true,
+          "paidAt": "2024-09-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 714,
+          "paid": true,
+          "paidAt": "2024-09-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2024-09-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2024-09-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2024-09-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2024-09-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 29.4,
+              "note": "Trabalho",
+              "date": "2024-09-04"
+            },
+            {
+              "amount": 24,
+              "note": "Shopping",
+              "date": "2024-09-11"
+            },
+            {
+              "amount": 35,
+              "note": "Centro",
+              "date": "2024-09-18"
+            }
+          ],
+          "paidAt": "2024-09-18"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 330,
+              "note": "Compra mensal",
+              "date": "2024-09-04"
+            },
+            {
+              "amount": 118,
+              "note": "Feira",
+              "date": "2024-09-11"
+            },
+            {
+              "amount": 118,
+              "note": "Reposicao",
+              "date": "2024-09-18"
+            }
+          ],
+          "paidAt": "2024-09-18"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 48,
+              "note": "Pizza",
+              "date": "2024-09-04"
+            },
+            {
+              "amount": 68,
+              "note": "Hamburguer",
+              "date": "2024-09-11"
+            },
+            {
+              "amount": 26,
+              "note": "Japones",
+              "date": "2024-09-18"
+            }
+          ],
+          "paidAt": "2024-09-18"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 51,
+              "note": "Remedios",
+              "date": "2024-09-04"
+            },
+            {
+              "amount": 46,
+              "note": "Higiene",
+              "date": "2024-09-11"
+            }
+          ],
+          "paidAt": "2024-09-11"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 178,
+              "note": "Carro",
+              "date": "2024-09-04"
+            },
+            {
+              "amount": 176,
+              "note": "Moto",
+              "date": "2024-09-11"
+            }
+          ],
+          "paidAt": "2024-09-11"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 138,
+              "note": "Racao",
+              "date": "2024-09-04"
+            },
+            {
+              "amount": 116,
+              "note": "Banho",
+              "date": "2024-09-11"
+            }
+          ],
+          "paidAt": "2024-09-11"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 115,
+              "note": "Cinema",
+              "date": "2024-09-04"
+            },
+            {
+              "amount": 106,
+              "note": "Barzinho",
+              "date": "2024-09-11"
+            }
+          ],
+          "paidAt": "2024-09-11"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 96,
+              "note": "Limpesa",
+              "date": "2024-09-04"
+            },
+            {
+              "amount": 102,
+              "note": "Utensilios",
+              "date": "2024-09-11"
+            }
+          ],
+          "paidAt": "2024-09-11"
+        }
+      ],
+      "manualExpenses": [
+        {
+          "name": "Consulta oftalmo",
+          "amount": 280,
+          "category": "fixed",
+          "paid": true,
+          "note": "Consulta anual",
+          "paidAt": "2024-09-24"
+        }
+      ],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 91,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Venda ange",
+          "amount": 420,
+          "person": "ange",
+          "note": "Venda ou comissao avulsa"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 10,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1850,
+          "paid": true,
+          "paidAt": "2024-10-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 433,
+          "paid": true,
+          "paidAt": "2024-10-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 278,
+          "paid": true,
+          "paidAt": "2024-10-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 92,
+          "paid": true,
+          "paidAt": "2024-10-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 139.9,
+          "paid": true,
+          "paidAt": "2024-10-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 74,
+          "paid": true,
+          "paidAt": "2024-10-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2024-10-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2024-10-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 218,
+          "paid": true,
+          "paidAt": "2024-10-27"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1199,
+          "paid": true,
+          "paidAt": "2024-10-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 897,
+          "paid": true,
+          "paidAt": "2024-10-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 443,
+          "paid": true,
+          "paidAt": "2024-10-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 371,
+          "paid": true,
+          "paidAt": "2024-10-07"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 781,
+          "paid": true,
+          "paidAt": "2024-10-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2024-10-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2024-10-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2024-10-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2024-10-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 33,
+              "note": "Trabalho",
+              "date": "2024-10-05"
+            },
+            {
+              "amount": 26.5,
+              "note": "Shopping",
+              "date": "2024-10-12"
+            },
+            {
+              "amount": 39,
+              "note": "Centro",
+              "date": "2024-10-19"
+            }
+          ],
+          "paidAt": "2024-10-19"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 339.9,
+              "note": "Compra mensal",
+              "date": "2024-10-05"
+            },
+            {
+              "amount": 136,
+              "note": "Feira",
+              "date": "2024-10-12"
+            },
+            {
+              "amount": 143,
+              "note": "Reposicao",
+              "date": "2024-10-19"
+            }
+          ],
+          "paidAt": "2024-10-19"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 54,
+              "note": "Pizza",
+              "date": "2024-10-05"
+            },
+            {
+              "amount": 48,
+              "note": "Hamburguer",
+              "date": "2024-10-12"
+            },
+            {
+              "amount": 34,
+              "note": "Japones",
+              "date": "2024-10-19"
+            }
+          ],
+          "paidAt": "2024-10-19"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 60,
+              "note": "Remedios",
+              "date": "2024-10-05"
+            },
+            {
+              "amount": 24,
+              "note": "Higiene",
+              "date": "2024-10-12"
+            }
+          ],
+          "paidAt": "2024-10-12"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 196,
+              "note": "Carro",
+              "date": "2024-10-05"
+            },
+            {
+              "amount": 120,
+              "note": "Moto",
+              "date": "2024-10-12"
+            }
+          ],
+          "paidAt": "2024-10-12"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 154,
+              "note": "Racao",
+              "date": "2024-10-05"
+            },
+            {
+              "amount": 62,
+              "note": "Banho",
+              "date": "2024-10-12"
+            }
+          ],
+          "paidAt": "2024-10-12"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 135,
+              "note": "Cinema",
+              "date": "2024-10-05"
+            },
+            {
+              "amount": 123,
+              "note": "Barzinho",
+              "date": "2024-10-12"
+            }
+          ],
+          "paidAt": "2024-10-12"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 48,
+              "note": "Limpesa",
+              "date": "2024-10-05"
+            }
+          ],
+          "paidAt": "2024-10-05"
+        }
+      ],
+      "manualExpenses": [],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 109,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Hora extra mk",
+          "amount": 680,
+          "person": "mk",
+          "note": "Horas extras no projeto principal"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 11,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1850,
+          "paid": true,
+          "paidAt": "2024-11-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 436,
+          "paid": true,
+          "paidAt": "2024-11-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 298,
+          "paid": true,
+          "paidAt": "2024-11-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 102,
+          "paid": true,
+          "paidAt": "2024-11-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 139.9,
+          "paid": true,
+          "paidAt": "2024-11-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 73,
+          "paid": true,
+          "paidAt": "2024-11-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2024-11-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2024-11-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 221,
+          "paid": true,
+          "paidAt": "2024-11-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1412,
+          "paid": true,
+          "paidAt": "2024-11-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 1051,
+          "paid": true,
+          "paidAt": "2024-11-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 484,
+          "paid": true,
+          "paidAt": "2024-11-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 408,
+          "paid": true,
+          "paidAt": "2024-11-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 728,
+          "paid": true,
+          "paidAt": "2024-11-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2024-11-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2024-11-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2024-11-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2024-11-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 36.6,
+              "note": "Trabalho",
+              "date": "2024-11-06"
+            },
+            {
+              "amount": 29,
+              "note": "Shopping",
+              "date": "2024-11-13"
+            },
+            {
+              "amount": 51,
+              "note": "Centro",
+              "date": "2024-11-20"
+            }
+          ],
+          "paidAt": "2024-11-20"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 349.8,
+              "note": "Compra mensal",
+              "date": "2024-11-06"
+            },
+            {
+              "amount": 82,
+              "note": "Feira",
+              "date": "2024-11-13"
+            },
+            {
+              "amount": 168,
+              "note": "Reposicao",
+              "date": "2024-11-20"
+            }
+          ],
+          "paidAt": "2024-11-20"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 36,
+              "note": "Pizza",
+              "date": "2024-11-06"
+            },
+            {
+              "amount": 53,
+              "note": "Hamburguer",
+              "date": "2024-11-13"
+            },
+            {
+              "amount": 42,
+              "note": "Japones",
+              "date": "2024-11-20"
+            }
+          ],
+          "paidAt": "2024-11-20"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 69,
+              "note": "Remedios",
+              "date": "2024-11-06"
+            },
+            {
+              "amount": 35,
+              "note": "Higiene",
+              "date": "2024-11-13"
+            }
+          ],
+          "paidAt": "2024-11-13"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 214,
+              "note": "Carro",
+              "date": "2024-11-06"
+            },
+            {
+              "amount": 134,
+              "note": "Moto",
+              "date": "2024-11-13"
+            }
+          ],
+          "paidAt": "2024-11-13"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 170,
+              "note": "Racao",
+              "date": "2024-11-06"
+            },
+            {
+              "amount": 80,
+              "note": "Banho",
+              "date": "2024-11-13"
+            }
+          ],
+          "paidAt": "2024-11-13"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 155,
+              "note": "Cinema",
+              "date": "2024-11-06"
+            },
+            {
+              "amount": 55,
+              "note": "Barzinho",
+              "date": "2024-11-13"
+            },
+            {
+              "amount": 120,
+              "note": "Passeio",
+              "date": "2024-11-20"
+            }
+          ],
+          "paidAt": "2024-11-20"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 60,
+              "note": "Limpesa",
+              "date": "2024-11-06"
+            },
+            {
+              "amount": 72,
+              "note": "Utensilios",
+              "date": "2024-11-13"
+            }
+          ],
+          "paidAt": "2024-11-13"
+        }
+      ],
+      "manualExpenses": [],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 127,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Venda ange",
+          "amount": 300,
+          "person": "ange",
+          "note": "Venda ou comissao avulsa"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 12,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1850,
+          "paid": true,
+          "paidAt": "2024-12-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 430,
+          "paid": true,
+          "paidAt": "2024-12-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 304,
+          "paid": true,
+          "paidAt": "2024-12-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 92,
+          "paid": true,
+          "paidAt": "2024-12-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 139.9,
+          "paid": true,
+          "paidAt": "2024-12-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 77,
+          "paid": true,
+          "paidAt": "2024-12-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2024-12-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2024-12-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 218,
+          "paid": true,
+          "paidAt": "2024-12-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1485,
+          "paid": true,
+          "paidAt": "2024-12-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 850,
+          "paid": true,
+          "paidAt": "2024-12-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 345,
+          "paid": true,
+          "paidAt": "2024-12-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 350,
+          "paid": true,
+          "paidAt": "2024-12-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 795,
+          "paid": true,
+          "paidAt": "2024-12-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2024-12-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2024-12-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2024-12-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2024-12-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 25.2,
+              "note": "Trabalho",
+              "date": "2024-12-04"
+            },
+            {
+              "amount": 31.5,
+              "note": "Shopping",
+              "date": "2024-12-11"
+            },
+            {
+              "amount": 39,
+              "note": "Centro",
+              "date": "2024-12-18"
+            }
+          ],
+          "paidAt": "2024-12-18"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 369.6,
+              "note": "Compra mensal",
+              "date": "2024-12-04"
+            },
+            {
+              "amount": 100,
+              "note": "Feira",
+              "date": "2024-12-11"
+            },
+            {
+              "amount": 183,
+              "note": "Reposicao",
+              "date": "2024-12-18"
+            }
+          ],
+          "paidAt": "2024-12-18"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 42,
+              "note": "Pizza",
+              "date": "2024-12-04"
+            },
+            {
+              "amount": 58,
+              "note": "Hamburguer",
+              "date": "2024-12-11"
+            },
+            {
+              "amount": 26,
+              "note": "Japones",
+              "date": "2024-12-18"
+            }
+          ],
+          "paidAt": "2024-12-18"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 42,
+              "note": "Remedios",
+              "date": "2024-12-04"
+            },
+            {
+              "amount": 46,
+              "note": "Higiene",
+              "date": "2024-12-11"
+            }
+          ],
+          "paidAt": "2024-12-11"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 160,
+              "note": "Carro",
+              "date": "2024-12-04"
+            },
+            {
+              "amount": 148,
+              "note": "Moto",
+              "date": "2024-12-11"
+            }
+          ],
+          "paidAt": "2024-12-11"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 138,
+              "note": "Racao",
+              "date": "2024-12-04"
+            },
+            {
+              "amount": 98,
+              "note": "Banho",
+              "date": "2024-12-11"
+            }
+          ],
+          "paidAt": "2024-12-11"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 95,
+              "note": "Cinema",
+              "date": "2024-12-04"
+            },
+            {
+              "amount": 72,
+              "note": "Barzinho",
+              "date": "2024-12-11"
+            },
+            {
+              "amount": 142,
+              "note": "Passeio",
+              "date": "2024-12-18"
+            }
+          ],
+          "paidAt": "2024-12-18"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 72,
+              "note": "Limpesa",
+              "date": "2024-12-04"
+            }
+          ],
+          "paidAt": "2024-12-04"
+        }
+      ],
+      "manualExpenses": [
+        {
+          "name": "Presentes de Natal",
+          "amount": 760,
+          "category": "variable",
+          "paid": true,
+          "note": "Familia e amigos",
+          "paidAt": "2024-12-24"
+        }
+      ],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 55,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Decimo terceiro mk",
+          "amount": 6200,
+          "person": "mk",
+          "note": "Decimo terceiro"
+        },
+        {
+          "name": "Decimo terceiro ange",
+          "amount": 4800,
+          "person": "ange",
+          "note": "Decimo terceiro"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1895,
+          "paid": true,
+          "paidAt": "2025-01-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 441,
+          "paid": true,
+          "paidAt": "2025-01-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 323,
+          "paid": true,
+          "paidAt": "2025-01-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 105,
+          "paid": true,
+          "paidAt": "2025-01-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 139.9,
+          "paid": true,
+          "paidAt": "2025-01-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 80,
+          "paid": true,
+          "paidAt": "2025-01-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2025-01-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2025-01-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 231,
+          "paid": true,
+          "paidAt": "2025-01-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 998,
+          "paid": true,
+          "paidAt": "2025-01-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 814,
+          "paid": true,
+          "paidAt": "2025-01-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 451,
+          "paid": true,
+          "paidAt": "2025-01-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 332,
+          "paid": true,
+          "paidAt": "2025-01-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 742,
+          "paid": true,
+          "paidAt": "2025-01-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2025-01-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2025-01-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2025-01-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2025-01-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 21.6,
+              "note": "Trabalho",
+              "date": "2025-01-05"
+            },
+            {
+              "amount": 24,
+              "note": "Shopping",
+              "date": "2025-01-12"
+            },
+            {
+              "amount": 35,
+              "note": "Centro",
+              "date": "2025-01-19"
+            }
+          ],
+          "paidAt": "2025-01-19"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 349.8,
+              "note": "Compra mensal",
+              "date": "2025-01-05"
+            },
+            {
+              "amount": 118,
+              "note": "Feira",
+              "date": "2025-01-12"
+            },
+            {
+              "amount": 208,
+              "note": "Reposicao",
+              "date": "2025-01-19"
+            }
+          ],
+          "paidAt": "2025-01-19"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 48,
+              "note": "Pizza",
+              "date": "2025-01-05"
+            },
+            {
+              "amount": 53,
+              "note": "Hamburguer",
+              "date": "2025-01-12"
+            },
+            {
+              "amount": 34,
+              "note": "Japones",
+              "date": "2025-01-19"
+            }
+          ],
+          "paidAt": "2025-01-19"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 51,
+              "note": "Remedios",
+              "date": "2025-01-05"
+            },
+            {
+              "amount": 24,
+              "note": "Higiene",
+              "date": "2025-01-12"
+            }
+          ],
+          "paidAt": "2025-01-12"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 178,
+              "note": "Carro",
+              "date": "2025-01-05"
+            },
+            {
+              "amount": 162,
+              "note": "Moto",
+              "date": "2025-01-12"
+            }
+          ],
+          "paidAt": "2025-01-12"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 154,
+              "note": "Racao",
+              "date": "2025-01-05"
+            },
+            {
+              "amount": 116,
+              "note": "Banho",
+              "date": "2025-01-12"
+            }
+          ],
+          "paidAt": "2025-01-12"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 115,
+              "note": "Cinema",
+              "date": "2025-01-05"
+            },
+            {
+              "amount": 89,
+              "note": "Barzinho",
+              "date": "2025-01-12"
+            },
+            {
+              "amount": 164,
+              "note": "Passeio",
+              "date": "2025-01-19"
+            }
+          ],
+          "paidAt": "2025-01-19"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 60,
+              "note": "Limpesa",
+              "date": "2025-01-05"
+            },
+            {
+              "amount": 102,
+              "note": "Utensilios",
+              "date": "2025-01-12"
+            }
+          ],
+          "paidAt": "2025-01-12"
+        }
+      ],
+      "manualExpenses": [
+        {
+          "name": "IPVA carro",
+          "amount": 620,
+          "category": "fixed",
+          "paid": true,
+          "note": "Cota unica",
+          "paidAt": "2025-01-24"
+        }
+      ],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 73,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 2,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1895,
+          "paid": true,
+          "paidAt": "2025-02-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 444,
+          "paid": true,
+          "paidAt": "2025-02-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 320,
+          "paid": true,
+          "paidAt": "2025-02-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 95,
+          "paid": true,
+          "paidAt": "2025-02-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 139.9,
+          "paid": true,
+          "paidAt": "2025-02-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 78,
+          "paid": true,
+          "paidAt": "2025-02-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2025-02-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2025-02-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 228,
+          "paid": true,
+          "paidAt": "2025-02-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1071,
+          "paid": true,
+          "paidAt": "2025-02-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 873,
+          "paid": true,
+          "paidAt": "2025-02-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 427,
+          "paid": true,
+          "paidAt": "2025-02-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 424,
+          "paid": true,
+          "paidAt": "2025-02-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 809,
+          "paid": true,
+          "paidAt": "2025-02-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2025-02-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2025-02-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2025-02-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2025-02-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 25.2,
+              "note": "Trabalho",
+              "date": "2025-02-06"
+            },
+            {
+              "amount": 26.5,
+              "note": "Shopping",
+              "date": "2025-02-13"
+            },
+            {
+              "amount": 39,
+              "note": "Centro",
+              "date": "2025-02-20"
+            }
+          ],
+          "paidAt": "2025-02-20"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 339.9,
+              "note": "Compra mensal",
+              "date": "2025-02-06"
+            },
+            {
+              "amount": 136,
+              "note": "Feira",
+              "date": "2025-02-13"
+            },
+            {
+              "amount": 168,
+              "note": "Reposicao",
+              "date": "2025-02-20"
+            }
+          ],
+          "paidAt": "2025-02-20"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 54,
+              "note": "Pizza",
+              "date": "2025-02-06"
+            },
+            {
+              "amount": 58,
+              "note": "Hamburguer",
+              "date": "2025-02-13"
+            },
+            {
+              "amount": 42,
+              "note": "Japones",
+              "date": "2025-02-20"
+            }
+          ],
+          "paidAt": "2025-02-20"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 60,
+              "note": "Remedios",
+              "date": "2025-02-06"
+            },
+            {
+              "amount": 35,
+              "note": "Higiene",
+              "date": "2025-02-13"
+            }
+          ],
+          "paidAt": "2025-02-13"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 196,
+              "note": "Carro",
+              "date": "2025-02-06"
+            },
+            {
+              "amount": 176,
+              "note": "Moto",
+              "date": "2025-02-13"
+            }
+          ],
+          "paidAt": "2025-02-13"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 170,
+              "note": "Racao",
+              "date": "2025-02-06"
+            },
+            {
+              "amount": 62,
+              "note": "Banho",
+              "date": "2025-02-13"
+            }
+          ],
+          "paidAt": "2025-02-13"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 135,
+              "note": "Cinema",
+              "date": "2025-02-06"
+            },
+            {
+              "amount": 106,
+              "note": "Barzinho",
+              "date": "2025-02-13"
+            }
+          ],
+          "paidAt": "2025-02-13"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 72,
+              "note": "Limpesa",
+              "date": "2025-02-06"
+            }
+          ],
+          "paidAt": "2025-02-06"
+        }
+      ],
+      "manualExpenses": [],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 91,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Hora extra mk",
+          "amount": 680,
+          "person": "mk",
+          "note": "Horas extras no projeto principal"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1895,
+          "paid": true,
+          "paidAt": "2025-03-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 438,
+          "paid": true,
+          "paidAt": "2025-03-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 302,
+          "paid": true,
+          "paidAt": "2025-03-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 105,
+          "paid": true,
+          "paidAt": "2025-03-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 139.9,
+          "paid": true,
+          "paidAt": "2025-03-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 77,
+          "paid": true,
+          "paidAt": "2025-03-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2025-03-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2025-03-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 231,
+          "paid": true,
+          "paidAt": "2025-03-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1284,
+          "paid": true,
+          "paidAt": "2025-03-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 932,
+          "paid": true,
+          "paidAt": "2025-03-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 468,
+          "paid": true,
+          "paidAt": "2025-03-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 406,
+          "paid": true,
+          "paidAt": "2025-03-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 636,
+          "paid": true,
+          "paidAt": "2025-03-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2025-03-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2025-03-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2025-03-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2025-03-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 28.8,
+              "note": "Trabalho",
+              "date": "2025-03-04"
+            },
+            {
+              "amount": 29,
+              "note": "Shopping",
+              "date": "2025-03-11"
+            },
+            {
+              "amount": 43,
+              "note": "Centro",
+              "date": "2025-03-18"
+            }
+          ],
+          "paidAt": "2025-03-18"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 323.4,
+              "note": "Compra mensal",
+              "date": "2025-03-04"
+            },
+            {
+              "amount": 82,
+              "note": "Feira",
+              "date": "2025-03-11"
+            },
+            {
+              "amount": 118,
+              "note": "Reposicao",
+              "date": "2025-03-18"
+            }
+          ],
+          "paidAt": "2025-03-18"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 36,
+              "note": "Pizza",
+              "date": "2025-03-04"
+            },
+            {
+              "amount": 63,
+              "note": "Hamburguer",
+              "date": "2025-03-11"
+            },
+            {
+              "amount": 26,
+              "note": "Japones",
+              "date": "2025-03-18"
+            }
+          ],
+          "paidAt": "2025-03-18"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 69,
+              "note": "Remedios",
+              "date": "2025-03-04"
+            },
+            {
+              "amount": 46,
+              "note": "Higiene",
+              "date": "2025-03-11"
+            }
+          ],
+          "paidAt": "2025-03-11"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 214,
+              "note": "Carro",
+              "date": "2025-03-04"
+            },
+            {
+              "amount": 120,
+              "note": "Moto",
+              "date": "2025-03-11"
+            }
+          ],
+          "paidAt": "2025-03-11"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 138,
+              "note": "Racao",
+              "date": "2025-03-04"
+            },
+            {
+              "amount": 80,
+              "note": "Banho",
+              "date": "2025-03-11"
+            }
+          ],
+          "paidAt": "2025-03-11"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 155,
+              "note": "Cinema",
+              "date": "2025-03-04"
+            },
+            {
+              "amount": 123,
+              "note": "Barzinho",
+              "date": "2025-03-11"
+            }
+          ],
+          "paidAt": "2025-03-11"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 84,
+              "note": "Limpesa",
+              "date": "2025-03-04"
+            },
+            {
+              "amount": 72,
+              "note": "Utensilios",
+              "date": "2025-03-11"
+            }
+          ],
+          "paidAt": "2025-03-11"
+        }
+      ],
+      "manualExpenses": [
+        {
+          "name": "Manutencao moto",
+          "amount": 540,
+          "category": "variable",
+          "paid": true,
+          "note": "Troca de pneus",
+          "paidAt": "2025-03-24"
+        }
+      ],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 109,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Venda ange",
+          "amount": 420,
+          "person": "ange",
+          "note": "Venda ou comissao avulsa"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1895,
+          "paid": true,
+          "paidAt": "2025-04-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 441,
+          "paid": true,
+          "paidAt": "2025-04-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 288,
+          "paid": true,
+          "paidAt": "2025-04-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 95,
+          "paid": true,
+          "paidAt": "2025-04-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 139.9,
+          "paid": true,
+          "paidAt": "2025-04-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 76,
+          "paid": true,
+          "paidAt": "2025-04-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2025-04-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2025-04-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 228,
+          "paid": true,
+          "paidAt": "2025-04-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1217,
+          "paid": true,
+          "paidAt": "2025-04-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 731,
+          "paid": true,
+          "paidAt": "2025-04-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 329,
+          "paid": true,
+          "paidAt": "2025-04-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 293,
+          "paid": true,
+          "paidAt": "2025-04-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 703,
+          "paid": true,
+          "paidAt": "2025-04-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2025-04-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2025-04-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2025-04-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2025-04-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 32.4,
+              "note": "Trabalho",
+              "date": "2025-04-05"
+            },
+            {
+              "amount": 31.5,
+              "note": "Shopping",
+              "date": "2025-04-12"
+            },
+            {
+              "amount": 31,
+              "note": "Centro",
+              "date": "2025-04-19"
+            }
+          ],
+          "paidAt": "2025-04-19"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 330,
+              "note": "Compra mensal",
+              "date": "2025-04-05"
+            },
+            {
+              "amount": 100,
+              "note": "Feira",
+              "date": "2025-04-12"
+            },
+            {
+              "amount": 143,
+              "note": "Reposicao",
+              "date": "2025-04-19"
+            }
+          ],
+          "paidAt": "2025-04-19"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 42,
+              "note": "Pizza",
+              "date": "2025-04-05"
+            },
+            {
+              "amount": 68,
+              "note": "Hamburguer",
+              "date": "2025-04-12"
+            },
+            {
+              "amount": 34,
+              "note": "Japones",
+              "date": "2025-04-19"
+            }
+          ],
+          "paidAt": "2025-04-19"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 42,
+              "note": "Remedios",
+              "date": "2025-04-05"
+            },
+            {
+              "amount": 24,
+              "note": "Higiene",
+              "date": "2025-04-12"
+            }
+          ],
+          "paidAt": "2025-04-12"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 160,
+              "note": "Carro",
+              "date": "2025-04-05"
+            },
+            {
+              "amount": 134,
+              "note": "Moto",
+              "date": "2025-04-12"
+            }
+          ],
+          "paidAt": "2025-04-12"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 154,
+              "note": "Racao",
+              "date": "2025-04-05"
+            },
+            {
+              "amount": 98,
+              "note": "Banho",
+              "date": "2025-04-12"
+            }
+          ],
+          "paidAt": "2025-04-12"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 95,
+              "note": "Cinema",
+              "date": "2025-04-05"
+            },
+            {
+              "amount": 55,
+              "note": "Barzinho",
+              "date": "2025-04-12"
+            }
+          ],
+          "paidAt": "2025-04-12"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 96,
+              "note": "Limpesa",
+              "date": "2025-04-05"
+            }
+          ],
+          "paidAt": "2025-04-05"
+        }
+      ],
+      "manualExpenses": [],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 127,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Hora extra mk",
+          "amount": 400,
+          "person": "mk",
+          "note": "Horas extras no projeto principal"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1895,
+          "paid": true,
+          "paidAt": "2025-05-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 444,
+          "paid": true,
+          "paidAt": "2025-05-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 262,
+          "paid": true,
+          "paidAt": "2025-05-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 105,
+          "paid": true,
+          "paidAt": "2025-05-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 139.9,
+          "paid": true,
+          "paidAt": "2025-05-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 74,
+          "paid": true,
+          "paidAt": "2025-05-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2025-05-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2025-05-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 231,
+          "paid": true,
+          "paidAt": "2025-05-27"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1290,
+          "paid": true,
+          "paidAt": "2025-05-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 790,
+          "paid": true,
+          "paidAt": "2025-05-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 370,
+          "paid": true,
+          "paidAt": "2025-05-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 330,
+          "paid": true,
+          "paidAt": "2025-05-07"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 890,
+          "paid": true,
+          "paidAt": "2025-05-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2025-05-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2025-05-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2025-05-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2025-05-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 21,
+              "note": "Trabalho",
+              "date": "2025-05-06"
+            },
+            {
+              "amount": 24,
+              "note": "Shopping",
+              "date": "2025-05-13"
+            },
+            {
+              "amount": 35,
+              "note": "Centro",
+              "date": "2025-05-20"
+            }
+          ],
+          "paidAt": "2025-05-20"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 336.6,
+              "note": "Compra mensal",
+              "date": "2025-05-06"
+            },
+            {
+              "amount": 118,
+              "note": "Feira",
+              "date": "2025-05-13"
+            },
+            {
+              "amount": 168,
+              "note": "Reposicao",
+              "date": "2025-05-20"
+            }
+          ],
+          "paidAt": "2025-05-20"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 48,
+              "note": "Pizza",
+              "date": "2025-05-06"
+            },
+            {
+              "amount": 48,
+              "note": "Hamburguer",
+              "date": "2025-05-13"
+            },
+            {
+              "amount": 42,
+              "note": "Japones",
+              "date": "2025-05-20"
+            }
+          ],
+          "paidAt": "2025-05-20"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 51,
+              "note": "Remedios",
+              "date": "2025-05-06"
+            },
+            {
+              "amount": 35,
+              "note": "Higiene",
+              "date": "2025-05-13"
+            }
+          ],
+          "paidAt": "2025-05-13"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 178,
+              "note": "Carro",
+              "date": "2025-05-06"
+            },
+            {
+              "amount": 148,
+              "note": "Moto",
+              "date": "2025-05-13"
+            }
+          ],
+          "paidAt": "2025-05-13"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 170,
+              "note": "Racao",
+              "date": "2025-05-06"
+            },
+            {
+              "amount": 116,
+              "note": "Banho",
+              "date": "2025-05-13"
+            }
+          ],
+          "paidAt": "2025-05-13"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 115,
+              "note": "Cinema",
+              "date": "2025-05-06"
+            },
+            {
+              "amount": 72,
+              "note": "Barzinho",
+              "date": "2025-05-13"
+            }
+          ],
+          "paidAt": "2025-05-13"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 48,
+              "note": "Limpesa",
+              "date": "2025-05-06"
+            }
+          ],
+          "paidAt": "2025-05-06"
+        }
+      ],
+      "manualExpenses": [
+        {
+          "name": "Viagem curta casal",
+          "amount": 980,
+          "category": "variable",
+          "paid": true,
+          "note": "Fim de semana em Campos",
+          "paidAt": "2025-05-24"
+        }
+      ],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 55,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Venda ange",
+          "amount": 300,
+          "person": "ange",
+          "note": "Venda ou comissao avulsa"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1895,
+          "paid": true,
+          "paidAt": "2025-06-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 438,
+          "paid": true,
+          "paidAt": "2025-06-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 262,
+          "paid": true,
+          "paidAt": "2025-06-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 95,
+          "paid": true,
+          "paidAt": "2025-06-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 139.9,
+          "paid": true,
+          "paidAt": "2025-06-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 75,
+          "paid": true,
+          "paidAt": "2025-06-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2025-06-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2025-06-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 228,
+          "paid": true,
+          "paidAt": "2025-06-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1363,
+          "paid": true,
+          "paidAt": "2025-06-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 944,
+          "paid": true,
+          "paidAt": "2025-06-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 411,
+          "paid": true,
+          "paidAt": "2025-06-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 367,
+          "paid": true,
+          "paidAt": "2025-06-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 597,
+          "paid": true,
+          "paidAt": "2025-06-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2025-06-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2025-06-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2025-06-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2025-06-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 24.6,
+              "note": "Trabalho",
+              "date": "2025-06-04"
+            },
+            {
+              "amount": 26.5,
+              "note": "Shopping",
+              "date": "2025-06-11"
+            },
+            {
+              "amount": 39,
+              "note": "Centro",
+              "date": "2025-06-18"
+            }
+          ],
+          "paidAt": "2025-06-18"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 333.3,
+              "note": "Compra mensal",
+              "date": "2025-06-04"
+            },
+            {
+              "amount": 136,
+              "note": "Feira",
+              "date": "2025-06-11"
+            },
+            {
+              "amount": 118,
+              "note": "Reposicao",
+              "date": "2025-06-18"
+            }
+          ],
+          "paidAt": "2025-06-18"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 54,
+              "note": "Pizza",
+              "date": "2025-06-04"
+            },
+            {
+              "amount": 53,
+              "note": "Hamburguer",
+              "date": "2025-06-11"
+            },
+            {
+              "amount": 26,
+              "note": "Japones",
+              "date": "2025-06-18"
+            }
+          ],
+          "paidAt": "2025-06-18"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 60,
+              "note": "Remedios",
+              "date": "2025-06-04"
+            },
+            {
+              "amount": 46,
+              "note": "Higiene",
+              "date": "2025-06-11"
+            }
+          ],
+          "paidAt": "2025-06-11"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 196,
+              "note": "Carro",
+              "date": "2025-06-04"
+            },
+            {
+              "amount": 162,
+              "note": "Moto",
+              "date": "2025-06-11"
+            }
+          ],
+          "paidAt": "2025-06-11"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 138,
+              "note": "Racao",
+              "date": "2025-06-04"
+            },
+            {
+              "amount": 62,
+              "note": "Banho",
+              "date": "2025-06-11"
+            }
+          ],
+          "paidAt": "2025-06-11"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 135,
+              "note": "Cinema",
+              "date": "2025-06-04"
+            },
+            {
+              "amount": 89,
+              "note": "Barzinho",
+              "date": "2025-06-11"
+            }
+          ],
+          "paidAt": "2025-06-11"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 60,
+              "note": "Limpesa",
+              "date": "2025-06-04"
+            },
+            {
+              "amount": 117,
+              "note": "Utensilios",
+              "date": "2025-06-11"
+            }
+          ],
+          "paidAt": "2025-06-11"
+        }
+      ],
+      "manualExpenses": [],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 73,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Hora extra mk",
+          "amount": 680,
+          "person": "mk",
+          "note": "Horas extras no projeto principal"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 7,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1895,
+          "paid": true,
+          "paidAt": "2025-07-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 441,
+          "paid": true,
+          "paidAt": "2025-07-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 264,
+          "paid": true,
+          "paidAt": "2025-07-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 105,
+          "paid": true,
+          "paidAt": "2025-07-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 139.9,
+          "paid": true,
+          "paidAt": "2025-07-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 76,
+          "paid": true,
+          "paidAt": "2025-07-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2025-07-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2025-07-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 231,
+          "paid": true,
+          "paidAt": "2025-07-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1016,
+          "paid": true,
+          "paidAt": "2025-07-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 908,
+          "paid": true,
+          "paidAt": "2025-07-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 517,
+          "paid": true,
+          "paidAt": "2025-07-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 404,
+          "paid": true,
+          "paidAt": "2025-07-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 664,
+          "paid": true,
+          "paidAt": "2025-07-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2025-07-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2025-07-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2025-07-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2025-07-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 28.2,
+              "note": "Trabalho",
+              "date": "2025-07-05"
+            },
+            {
+              "amount": 29,
+              "note": "Shopping",
+              "date": "2025-07-12"
+            },
+            {
+              "amount": 43,
+              "note": "Centro",
+              "date": "2025-07-19"
+            }
+          ],
+          "paidAt": "2025-07-19"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 343.2,
+              "note": "Compra mensal",
+              "date": "2025-07-05"
+            },
+            {
+              "amount": 82,
+              "note": "Feira",
+              "date": "2025-07-12"
+            },
+            {
+              "amount": 143,
+              "note": "Reposicao",
+              "date": "2025-07-19"
+            }
+          ],
+          "paidAt": "2025-07-19"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 36,
+              "note": "Pizza",
+              "date": "2025-07-05"
+            },
+            {
+              "amount": 58,
+              "note": "Hamburguer",
+              "date": "2025-07-12"
+            },
+            {
+              "amount": 34,
+              "note": "Japones",
+              "date": "2025-07-19"
+            }
+          ],
+          "paidAt": "2025-07-19"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 69,
+              "note": "Remedios",
+              "date": "2025-07-05"
+            },
+            {
+              "amount": 24,
+              "note": "Higiene",
+              "date": "2025-07-12"
+            }
+          ],
+          "paidAt": "2025-07-12"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 214,
+              "note": "Carro",
+              "date": "2025-07-05"
+            },
+            {
+              "amount": 176,
+              "note": "Moto",
+              "date": "2025-07-12"
+            }
+          ],
+          "paidAt": "2025-07-12"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 154,
+              "note": "Racao",
+              "date": "2025-07-05"
+            },
+            {
+              "amount": 80,
+              "note": "Banho",
+              "date": "2025-07-12"
+            }
+          ],
+          "paidAt": "2025-07-12"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 155,
+              "note": "Cinema",
+              "date": "2025-07-05"
+            },
+            {
+              "amount": 106,
+              "note": "Barzinho",
+              "date": "2025-07-12"
+            },
+            {
+              "amount": 120,
+              "note": "Passeio",
+              "date": "2025-07-19"
+            }
+          ],
+          "paidAt": "2025-07-19"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 72,
+              "note": "Limpesa",
+              "date": "2025-07-05"
+            }
+          ],
+          "paidAt": "2025-07-05"
+        }
+      ],
+      "manualExpenses": [
+        {
+          "name": "Notebook acessorios",
+          "amount": 350,
+          "category": "cards",
+          "paid": true,
+          "note": "Capa e hub USB-C",
+          "cardKey": "nubank_mk",
+          "paidAt": "2025-07-09"
+        }
+      ],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 91,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1895,
+          "paid": true,
+          "paidAt": "2025-08-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 444,
+          "paid": true,
+          "paidAt": "2025-08-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 271,
+          "paid": true,
+          "paidAt": "2025-08-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 95,
+          "paid": true,
+          "paidAt": "2025-08-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 139.9,
+          "paid": true,
+          "paidAt": "2025-08-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 77,
+          "paid": true,
+          "paidAt": "2025-08-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2025-08-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2025-08-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 228,
+          "paid": true,
+          "paidAt": "2025-08-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1089,
+          "paid": true,
+          "paidAt": "2025-08-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 967,
+          "paid": true,
+          "paidAt": "2025-08-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 493,
+          "paid": true,
+          "paidAt": "2025-08-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 346,
+          "paid": true,
+          "paidAt": "2025-08-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 731,
+          "paid": true,
+          "paidAt": "2025-08-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2025-08-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2025-08-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2025-08-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2025-08-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 31.8,
+              "note": "Trabalho",
+              "date": "2025-08-06"
+            },
+            {
+              "amount": 31.5,
+              "note": "Shopping",
+              "date": "2025-08-13"
+            },
+            {
+              "amount": 31,
+              "note": "Centro",
+              "date": "2025-08-20"
+            }
+          ],
+          "paidAt": "2025-08-20"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 346.5,
+              "note": "Compra mensal",
+              "date": "2025-08-06"
+            },
+            {
+              "amount": 100,
+              "note": "Feira",
+              "date": "2025-08-13"
+            },
+            {
+              "amount": 168,
+              "note": "Reposicao",
+              "date": "2025-08-20"
+            }
+          ],
+          "paidAt": "2025-08-20"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 42,
+              "note": "Pizza",
+              "date": "2025-08-06"
+            },
+            {
+              "amount": 63,
+              "note": "Hamburguer",
+              "date": "2025-08-13"
+            },
+            {
+              "amount": 42,
+              "note": "Japones",
+              "date": "2025-08-20"
+            }
+          ],
+          "paidAt": "2025-08-20"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 42,
+              "note": "Remedios",
+              "date": "2025-08-06"
+            },
+            {
+              "amount": 35,
+              "note": "Higiene",
+              "date": "2025-08-13"
+            }
+          ],
+          "paidAt": "2025-08-13"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 160,
+              "note": "Carro",
+              "date": "2025-08-06"
+            },
+            {
+              "amount": 120,
+              "note": "Moto",
+              "date": "2025-08-13"
+            }
+          ],
+          "paidAt": "2025-08-13"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 170,
+              "note": "Racao",
+              "date": "2025-08-06"
+            },
+            {
+              "amount": 98,
+              "note": "Banho",
+              "date": "2025-08-13"
+            }
+          ],
+          "paidAt": "2025-08-13"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 95,
+              "note": "Cinema",
+              "date": "2025-08-06"
+            },
+            {
+              "amount": 123,
+              "note": "Barzinho",
+              "date": "2025-08-13"
+            }
+          ],
+          "paidAt": "2025-08-13"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 84,
+              "note": "Limpesa",
+              "date": "2025-08-06"
+            }
+          ],
+          "paidAt": "2025-08-06"
+        }
+      ],
+      "manualExpenses": [
+        {
+          "name": "Dentista ange",
+          "amount": 430,
+          "category": "fixed",
+          "paid": true,
+          "note": "Canal",
+          "paidAt": "2025-08-24"
+        }
+      ],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 109,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Hora extra mk",
+          "amount": 400,
+          "person": "mk",
+          "note": "Horas extras no projeto principal"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 9,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1895,
+          "paid": true,
+          "paidAt": "2025-09-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 438,
+          "paid": true,
+          "paidAt": "2025-09-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 280,
+          "paid": true,
+          "paidAt": "2025-09-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 105,
+          "paid": true,
+          "paidAt": "2025-09-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 149.9,
+          "paid": true,
+          "paidAt": "2025-09-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 78,
+          "paid": true,
+          "paidAt": "2025-09-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2025-09-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2025-09-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 231,
+          "paid": true,
+          "paidAt": "2025-09-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1162,
+          "paid": true,
+          "paidAt": "2025-09-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 766,
+          "paid": true,
+          "paidAt": "2025-09-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 354,
+          "paid": true,
+          "paidAt": "2025-09-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 328,
+          "paid": true,
+          "paidAt": "2025-09-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 798,
+          "paid": true,
+          "paidAt": "2025-09-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2025-09-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2025-09-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2025-09-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2025-09-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 35.4,
+              "note": "Trabalho",
+              "date": "2025-09-04"
+            },
+            {
+              "amount": 24,
+              "note": "Shopping",
+              "date": "2025-09-11"
+            },
+            {
+              "amount": 35,
+              "note": "Centro",
+              "date": "2025-09-18"
+            }
+          ],
+          "paidAt": "2025-09-18"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 330,
+              "note": "Compra mensal",
+              "date": "2025-09-04"
+            },
+            {
+              "amount": 118,
+              "note": "Feira",
+              "date": "2025-09-11"
+            },
+            {
+              "amount": 118,
+              "note": "Reposicao",
+              "date": "2025-09-18"
+            }
+          ],
+          "paidAt": "2025-09-18"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 48,
+              "note": "Pizza",
+              "date": "2025-09-04"
+            },
+            {
+              "amount": 68,
+              "note": "Hamburguer",
+              "date": "2025-09-11"
+            },
+            {
+              "amount": 26,
+              "note": "Japones",
+              "date": "2025-09-18"
+            }
+          ],
+          "paidAt": "2025-09-18"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 51,
+              "note": "Remedios",
+              "date": "2025-09-04"
+            },
+            {
+              "amount": 46,
+              "note": "Higiene",
+              "date": "2025-09-11"
+            }
+          ],
+          "paidAt": "2025-09-11"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 178,
+              "note": "Carro",
+              "date": "2025-09-04"
+            },
+            {
+              "amount": 134,
+              "note": "Moto",
+              "date": "2025-09-11"
+            }
+          ],
+          "paidAt": "2025-09-11"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 138,
+              "note": "Racao",
+              "date": "2025-09-04"
+            },
+            {
+              "amount": 116,
+              "note": "Banho",
+              "date": "2025-09-11"
+            }
+          ],
+          "paidAt": "2025-09-11"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 115,
+              "note": "Cinema",
+              "date": "2025-09-04"
+            },
+            {
+              "amount": 55,
+              "note": "Barzinho",
+              "date": "2025-09-11"
+            }
+          ],
+          "paidAt": "2025-09-11"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 96,
+              "note": "Limpesa",
+              "date": "2025-09-04"
+            },
+            {
+              "amount": 102,
+              "note": "Utensilios",
+              "date": "2025-09-11"
+            }
+          ],
+          "paidAt": "2025-09-11"
+        }
+      ],
+      "manualExpenses": [],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 127,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Venda ange",
+          "amount": 420,
+          "person": "ange",
+          "note": "Venda ou comissao avulsa"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 10,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1895,
+          "paid": true,
+          "paidAt": "2025-10-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 441,
+          "paid": true,
+          "paidAt": "2025-10-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 272,
+          "paid": true,
+          "paidAt": "2025-10-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 95,
+          "paid": true,
+          "paidAt": "2025-10-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 149.9,
+          "paid": true,
+          "paidAt": "2025-10-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 76,
+          "paid": true,
+          "paidAt": "2025-10-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2025-10-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2025-10-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 228,
+          "paid": true,
+          "paidAt": "2025-10-27"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1235,
+          "paid": true,
+          "paidAt": "2025-10-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 825,
+          "paid": true,
+          "paidAt": "2025-10-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 395,
+          "paid": true,
+          "paidAt": "2025-10-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 365,
+          "paid": true,
+          "paidAt": "2025-10-07"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 625,
+          "paid": true,
+          "paidAt": "2025-10-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2025-10-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2025-10-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2025-10-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2025-10-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 24,
+              "note": "Trabalho",
+              "date": "2025-10-05"
+            },
+            {
+              "amount": 26.5,
+              "note": "Shopping",
+              "date": "2025-10-12"
+            },
+            {
+              "amount": 39,
+              "note": "Centro",
+              "date": "2025-10-19"
+            }
+          ],
+          "paidAt": "2025-10-19"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 339.9,
+              "note": "Compra mensal",
+              "date": "2025-10-05"
+            },
+            {
+              "amount": 136,
+              "note": "Feira",
+              "date": "2025-10-12"
+            },
+            {
+              "amount": 143,
+              "note": "Reposicao",
+              "date": "2025-10-19"
+            }
+          ],
+          "paidAt": "2025-10-19"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 54,
+              "note": "Pizza",
+              "date": "2025-10-05"
+            },
+            {
+              "amount": 48,
+              "note": "Hamburguer",
+              "date": "2025-10-12"
+            },
+            {
+              "amount": 34,
+              "note": "Japones",
+              "date": "2025-10-19"
+            }
+          ],
+          "paidAt": "2025-10-19"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 60,
+              "note": "Remedios",
+              "date": "2025-10-05"
+            },
+            {
+              "amount": 24,
+              "note": "Higiene",
+              "date": "2025-10-12"
+            }
+          ],
+          "paidAt": "2025-10-12"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 196,
+              "note": "Carro",
+              "date": "2025-10-05"
+            },
+            {
+              "amount": 148,
+              "note": "Moto",
+              "date": "2025-10-12"
+            }
+          ],
+          "paidAt": "2025-10-12"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 154,
+              "note": "Racao",
+              "date": "2025-10-05"
+            },
+            {
+              "amount": 62,
+              "note": "Banho",
+              "date": "2025-10-12"
+            }
+          ],
+          "paidAt": "2025-10-12"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 135,
+              "note": "Cinema",
+              "date": "2025-10-05"
+            },
+            {
+              "amount": 72,
+              "note": "Barzinho",
+              "date": "2025-10-12"
+            }
+          ],
+          "paidAt": "2025-10-12"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 48,
+              "note": "Limpesa",
+              "date": "2025-10-05"
+            }
+          ],
+          "paidAt": "2025-10-05"
+        }
+      ],
+      "manualExpenses": [
+        {
+          "name": "Imposto MEI",
+          "amount": 180,
+          "category": "fixed",
+          "paid": true,
+          "note": "Guia trimestral",
+          "paidAt": "2025-10-24"
+        }
+      ],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 55,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Hora extra mk",
+          "amount": 680,
+          "person": "mk",
+          "note": "Horas extras no projeto principal"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 11,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1895,
+          "paid": true,
+          "paidAt": "2025-11-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 444,
+          "paid": true,
+          "paidAt": "2025-11-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 292,
+          "paid": true,
+          "paidAt": "2025-11-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 105,
+          "paid": true,
+          "paidAt": "2025-11-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 149.9,
+          "paid": true,
+          "paidAt": "2025-11-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 75,
+          "paid": true,
+          "paidAt": "2025-11-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2025-11-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2025-11-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 231,
+          "paid": true,
+          "paidAt": "2025-11-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1448,
+          "paid": true,
+          "paidAt": "2025-11-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 979,
+          "paid": true,
+          "paidAt": "2025-11-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 436,
+          "paid": true,
+          "paidAt": "2025-11-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 402,
+          "paid": true,
+          "paidAt": "2025-11-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 812,
+          "paid": true,
+          "paidAt": "2025-11-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2025-11-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2025-11-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2025-11-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2025-11-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 27.6,
+              "note": "Trabalho",
+              "date": "2025-11-06"
+            },
+            {
+              "amount": 29,
+              "note": "Shopping",
+              "date": "2025-11-13"
+            },
+            {
+              "amount": 51,
+              "note": "Centro",
+              "date": "2025-11-20"
+            }
+          ],
+          "paidAt": "2025-11-20"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 349.8,
+              "note": "Compra mensal",
+              "date": "2025-11-06"
+            },
+            {
+              "amount": 82,
+              "note": "Feira",
+              "date": "2025-11-13"
+            },
+            {
+              "amount": 168,
+              "note": "Reposicao",
+              "date": "2025-11-20"
+            }
+          ],
+          "paidAt": "2025-11-20"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 36,
+              "note": "Pizza",
+              "date": "2025-11-06"
+            },
+            {
+              "amount": 53,
+              "note": "Hamburguer",
+              "date": "2025-11-13"
+            },
+            {
+              "amount": 42,
+              "note": "Japones",
+              "date": "2025-11-20"
+            }
+          ],
+          "paidAt": "2025-11-20"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 69,
+              "note": "Remedios",
+              "date": "2025-11-06"
+            },
+            {
+              "amount": 35,
+              "note": "Higiene",
+              "date": "2025-11-13"
+            }
+          ],
+          "paidAt": "2025-11-13"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 214,
+              "note": "Carro",
+              "date": "2025-11-06"
+            },
+            {
+              "amount": 162,
+              "note": "Moto",
+              "date": "2025-11-13"
+            }
+          ],
+          "paidAt": "2025-11-13"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 170,
+              "note": "Racao",
+              "date": "2025-11-06"
+            },
+            {
+              "amount": 80,
+              "note": "Banho",
+              "date": "2025-11-13"
+            }
+          ],
+          "paidAt": "2025-11-13"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 155,
+              "note": "Cinema",
+              "date": "2025-11-06"
+            },
+            {
+              "amount": 89,
+              "note": "Barzinho",
+              "date": "2025-11-13"
+            },
+            {
+              "amount": 120,
+              "note": "Passeio",
+              "date": "2025-11-20"
+            }
+          ],
+          "paidAt": "2025-11-20"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 60,
+              "note": "Limpesa",
+              "date": "2025-11-06"
+            },
+            {
+              "amount": 72,
+              "note": "Utensilios",
+              "date": "2025-11-13"
+            }
+          ],
+          "paidAt": "2025-11-13"
+        }
+      ],
+      "manualExpenses": [
+        {
+          "name": "Black Friday casa",
+          "amount": 890,
+          "category": "cards",
+          "paid": true,
+          "note": "Eletros pequenos",
+          "cardKey": "inter_casal",
+          "paidAt": "2025-11-21"
+        }
+      ],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 73,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Venda ange",
+          "amount": 300,
+          "person": "ange",
+          "note": "Venda ou comissao avulsa"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 12,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1895,
+          "paid": true,
+          "paidAt": "2025-12-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 438,
+          "paid": true,
+          "paidAt": "2025-12-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 318,
+          "paid": true,
+          "paidAt": "2025-12-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 95,
+          "paid": true,
+          "paidAt": "2025-12-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 149.9,
+          "paid": true,
+          "paidAt": "2025-12-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 79,
+          "paid": true,
+          "paidAt": "2025-12-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2025-12-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 109.9,
+          "paid": true,
+          "paidAt": "2025-12-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 228,
+          "paid": true,
+          "paidAt": "2025-12-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1521,
+          "paid": true,
+          "paidAt": "2025-12-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 1038,
+          "paid": true,
+          "paidAt": "2025-12-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 477,
+          "paid": true,
+          "paidAt": "2025-12-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 344,
+          "paid": true,
+          "paidAt": "2025-12-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 879,
+          "paid": true,
+          "paidAt": "2025-12-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2025-12-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2025-12-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2025-12-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2025-12-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 31.2,
+              "note": "Trabalho",
+              "date": "2025-12-04"
+            },
+            {
+              "amount": 31.5,
+              "note": "Shopping",
+              "date": "2025-12-11"
+            },
+            {
+              "amount": 39,
+              "note": "Centro",
+              "date": "2025-12-18"
+            }
+          ],
+          "paidAt": "2025-12-18"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 369.6,
+              "note": "Compra mensal",
+              "date": "2025-12-04"
+            },
+            {
+              "amount": 100,
+              "note": "Feira",
+              "date": "2025-12-11"
+            },
+            {
+              "amount": 183,
+              "note": "Reposicao",
+              "date": "2025-12-18"
+            }
+          ],
+          "paidAt": "2025-12-18"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 42,
+              "note": "Pizza",
+              "date": "2025-12-04"
+            },
+            {
+              "amount": 58,
+              "note": "Hamburguer",
+              "date": "2025-12-11"
+            },
+            {
+              "amount": 26,
+              "note": "Japones",
+              "date": "2025-12-18"
+            }
+          ],
+          "paidAt": "2025-12-18"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 42,
+              "note": "Remedios",
+              "date": "2025-12-04"
+            },
+            {
+              "amount": 46,
+              "note": "Higiene",
+              "date": "2025-12-11"
+            }
+          ],
+          "paidAt": "2025-12-11"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 160,
+              "note": "Carro",
+              "date": "2025-12-04"
+            },
+            {
+              "amount": 176,
+              "note": "Moto",
+              "date": "2025-12-11"
+            }
+          ],
+          "paidAt": "2025-12-11"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 138,
+              "note": "Racao",
+              "date": "2025-12-04"
+            },
+            {
+              "amount": 98,
+              "note": "Banho",
+              "date": "2025-12-11"
+            }
+          ],
+          "paidAt": "2025-12-11"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 95,
+              "note": "Cinema",
+              "date": "2025-12-04"
+            },
+            {
+              "amount": 106,
+              "note": "Barzinho",
+              "date": "2025-12-11"
+            },
+            {
+              "amount": 142,
+              "note": "Passeio",
+              "date": "2025-12-18"
+            }
+          ],
+          "paidAt": "2025-12-18"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 72,
+              "note": "Limpesa",
+              "date": "2025-12-04"
+            }
+          ],
+          "paidAt": "2025-12-04"
+        }
+      ],
+      "manualExpenses": [
+        {
+          "name": "Presentes de Natal",
+          "amount": 980,
+          "category": "variable",
+          "paid": true,
+          "note": "Familia ampliada",
+          "paidAt": "2025-12-24"
+        }
+      ],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 91,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Decimo terceiro mk",
+          "amount": 6200,
+          "person": "mk",
+          "note": "Decimo terceiro"
+        },
+        {
+          "name": "Decimo terceiro ange",
+          "amount": 4800,
+          "person": "ange",
+          "note": "Decimo terceiro"
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "month": 1,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1960,
+          "paid": true,
+          "paidAt": "2026-01-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 453,
+          "paid": true,
+          "paidAt": "2026-01-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 337,
+          "paid": true,
+          "paidAt": "2026-01-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 108,
+          "paid": true,
+          "paidAt": "2026-01-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 149.9,
+          "paid": true,
+          "paidAt": "2026-01-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 82,
+          "paid": true,
+          "paidAt": "2026-01-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 129.9,
+          "paid": true,
+          "paidAt": "2026-01-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2026-01-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 241,
+          "paid": true,
+          "paidAt": "2026-01-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1034,
+          "paid": true,
+          "paidAt": "2026-01-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 742,
+          "paid": true,
+          "paidAt": "2026-01-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 403,
+          "paid": true,
+          "paidAt": "2026-01-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 326,
+          "paid": true,
+          "paidAt": "2026-01-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 586,
+          "paid": true,
+          "paidAt": "2026-01-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2026-01-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2026-01-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2026-01-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2026-01-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 27.6,
+              "note": "Trabalho",
+              "date": "2026-01-05"
+            },
+            {
+              "amount": 24,
+              "note": "Shopping",
+              "date": "2026-01-12"
+            },
+            {
+              "amount": 35,
+              "note": "Centro",
+              "date": "2026-01-19"
+            }
+          ],
+          "paidAt": "2026-01-19"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 349.8,
+              "note": "Compra mensal",
+              "date": "2026-01-05"
+            },
+            {
+              "amount": 118,
+              "note": "Feira",
+              "date": "2026-01-12"
+            },
+            {
+              "amount": 208,
+              "note": "Reposicao",
+              "date": "2026-01-19"
+            }
+          ],
+          "paidAt": "2026-01-19"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 48,
+              "note": "Pizza",
+              "date": "2026-01-05"
+            },
+            {
+              "amount": 53,
+              "note": "Hamburguer",
+              "date": "2026-01-12"
+            },
+            {
+              "amount": 34,
+              "note": "Japones",
+              "date": "2026-01-19"
+            }
+          ],
+          "paidAt": "2026-01-19"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 51,
+              "note": "Remedios",
+              "date": "2026-01-05"
+            },
+            {
+              "amount": 24,
+              "note": "Higiene",
+              "date": "2026-01-12"
+            }
+          ],
+          "paidAt": "2026-01-12"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 178,
+              "note": "Carro",
+              "date": "2026-01-05"
+            },
+            {
+              "amount": 120,
+              "note": "Moto",
+              "date": "2026-01-12"
+            }
+          ],
+          "paidAt": "2026-01-12"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 154,
+              "note": "Racao",
+              "date": "2026-01-05"
+            },
+            {
+              "amount": 116,
+              "note": "Banho",
+              "date": "2026-01-12"
+            }
+          ],
+          "paidAt": "2026-01-12"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 115,
+              "note": "Cinema",
+              "date": "2026-01-05"
+            },
+            {
+              "amount": 123,
+              "note": "Barzinho",
+              "date": "2026-01-12"
+            },
+            {
+              "amount": 164,
+              "note": "Passeio",
+              "date": "2026-01-19"
+            }
+          ],
+          "paidAt": "2026-01-19"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 60,
+              "note": "Limpesa",
+              "date": "2026-01-05"
+            },
+            {
+              "amount": 102,
+              "note": "Utensilios",
+              "date": "2026-01-12"
+            }
+          ],
+          "paidAt": "2026-01-12"
+        }
+      ],
+      "manualExpenses": [
+        {
+          "name": "IPVA carro",
+          "amount": 670,
+          "category": "fixed",
+          "paid": true,
+          "note": "Cota unica",
+          "paidAt": "2026-01-24"
+        }
+      ],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 109,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "month": 2,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1960,
+          "paid": true,
+          "paidAt": "2026-02-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 456,
+          "paid": true,
+          "paidAt": "2026-02-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 334,
+          "paid": true,
+          "paidAt": "2026-02-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 98,
+          "paid": true,
+          "paidAt": "2026-02-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 149.9,
+          "paid": true,
+          "paidAt": "2026-02-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 80,
+          "paid": true,
+          "paidAt": "2026-02-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 129.9,
+          "paid": true,
+          "paidAt": "2026-02-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2026-02-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 238,
+          "paid": true,
+          "paidAt": "2026-02-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1107,
+          "paid": true,
+          "paidAt": "2026-02-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 801,
+          "paid": true,
+          "paidAt": "2026-02-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 379,
+          "paid": true,
+          "paidAt": "2026-02-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 418,
+          "paid": true,
+          "paidAt": "2026-02-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 653,
+          "paid": true,
+          "paidAt": "2026-02-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2026-02-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2026-02-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2026-02-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2026-02-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 31.2,
+              "note": "Trabalho",
+              "date": "2026-02-06"
+            },
+            {
+              "amount": 26.5,
+              "note": "Shopping",
+              "date": "2026-02-13"
+            },
+            {
+              "amount": 39,
+              "note": "Centro",
+              "date": "2026-02-20"
+            }
+          ],
+          "paidAt": "2026-02-20"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 339.9,
+              "note": "Compra mensal",
+              "date": "2026-02-06"
+            },
+            {
+              "amount": 136,
+              "note": "Feira",
+              "date": "2026-02-13"
+            },
+            {
+              "amount": 168,
+              "note": "Reposicao",
+              "date": "2026-02-20"
+            }
+          ],
+          "paidAt": "2026-02-20"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 54,
+              "note": "Pizza",
+              "date": "2026-02-06"
+            },
+            {
+              "amount": 58,
+              "note": "Hamburguer",
+              "date": "2026-02-13"
+            },
+            {
+              "amount": 42,
+              "note": "Japones",
+              "date": "2026-02-20"
+            }
+          ],
+          "paidAt": "2026-02-20"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 60,
+              "note": "Remedios",
+              "date": "2026-02-06"
+            },
+            {
+              "amount": 35,
+              "note": "Higiene",
+              "date": "2026-02-13"
+            }
+          ],
+          "paidAt": "2026-02-13"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 196,
+              "note": "Carro",
+              "date": "2026-02-06"
+            },
+            {
+              "amount": 134,
+              "note": "Moto",
+              "date": "2026-02-13"
+            }
+          ],
+          "paidAt": "2026-02-13"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 170,
+              "note": "Racao",
+              "date": "2026-02-06"
+            },
+            {
+              "amount": 62,
+              "note": "Banho",
+              "date": "2026-02-13"
+            }
+          ],
+          "paidAt": "2026-02-13"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 135,
+              "note": "Cinema",
+              "date": "2026-02-06"
+            },
+            {
+              "amount": 55,
+              "note": "Barzinho",
+              "date": "2026-02-13"
+            }
+          ],
+          "paidAt": "2026-02-13"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 72,
+              "note": "Limpesa",
+              "date": "2026-02-06"
+            }
+          ],
+          "paidAt": "2026-02-06"
+        }
+      ],
+      "manualExpenses": [
+        {
+          "name": "Exames pets",
+          "amount": 320,
+          "category": "fixed",
+          "paid": true,
+          "note": "Check-up anual",
+          "paidAt": "2026-02-24"
+        }
+      ],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 127,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Hora extra mk",
+          "amount": 680,
+          "person": "mk",
+          "note": "Horas extras no projeto principal"
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "month": 3,
+      "finalized": true,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1960,
+          "paid": true,
+          "paidAt": "2026-03-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 450,
+          "paid": true,
+          "paidAt": "2026-03-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 296,
+          "paid": true,
+          "paidAt": "2026-03-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 108,
+          "paid": true,
+          "paidAt": "2026-03-16"
+        },
+        {
+          "templateName": "Internet",
+          "amount": 149.9,
+          "paid": true,
+          "paidAt": "2026-03-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 79,
+          "paid": true,
+          "paidAt": "2026-03-20"
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 129.9,
+          "paid": true,
+          "paidAt": "2026-03-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2026-03-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 241,
+          "paid": true,
+          "paidAt": "2026-03-24"
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1320,
+          "paid": true,
+          "paidAt": "2026-03-09"
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 860,
+          "paid": true,
+          "paidAt": "2026-03-14"
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2026-03-19"
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 400,
+          "paid": true,
+          "paidAt": "2026-03-04"
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 720,
+          "paid": true,
+          "paidAt": "2026-03-21"
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2026-03-10"
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2026-03-13"
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2026-03-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": true,
+          "paidAt": "2026-03-17"
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 19.8,
+              "note": "Trabalho",
+              "date": "2026-03-04"
+            },
+            {
+              "amount": 29,
+              "note": "Shopping",
+              "date": "2026-03-11"
+            },
+            {
+              "amount": 43,
+              "note": "Centro",
+              "date": "2026-03-18"
+            }
+          ],
+          "paidAt": "2026-03-18"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 323.4,
+              "note": "Compra mensal",
+              "date": "2026-03-04"
+            },
+            {
+              "amount": 82,
+              "note": "Feira",
+              "date": "2026-03-11"
+            },
+            {
+              "amount": 118,
+              "note": "Reposicao",
+              "date": "2026-03-18"
+            }
+          ],
+          "paidAt": "2026-03-18"
+        },
+        {
+          "name": "Delivery",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 36,
+              "note": "Pizza",
+              "date": "2026-03-04"
+            },
+            {
+              "amount": 63,
+              "note": "Hamburguer",
+              "date": "2026-03-11"
+            },
+            {
+              "amount": 26,
+              "note": "Japones",
+              "date": "2026-03-18"
+            }
+          ],
+          "paidAt": "2026-03-18"
+        },
+        {
+          "name": "Farmacia",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 69,
+              "note": "Remedios",
+              "date": "2026-03-04"
+            },
+            {
+              "amount": 46,
+              "note": "Higiene",
+              "date": "2026-03-11"
+            }
+          ],
+          "paidAt": "2026-03-11"
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 214,
+              "note": "Carro",
+              "date": "2026-03-04"
+            },
+            {
+              "amount": 148,
+              "note": "Moto",
+              "date": "2026-03-11"
+            }
+          ],
+          "paidAt": "2026-03-11"
+        },
+        {
+          "name": "Pets",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 138,
+              "note": "Racao",
+              "date": "2026-03-04"
+            },
+            {
+              "amount": 80,
+              "note": "Banho",
+              "date": "2026-03-11"
+            }
+          ],
+          "paidAt": "2026-03-11"
+        },
+        {
+          "name": "Lazer",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 155,
+              "note": "Cinema",
+              "date": "2026-03-04"
+            },
+            {
+              "amount": 72,
+              "note": "Barzinho",
+              "date": "2026-03-11"
+            }
+          ],
+          "paidAt": "2026-03-11"
+        },
+        {
+          "name": "Casa",
+          "paid": true,
+          "entries": [
+            {
+              "amount": 84,
+              "note": "Limpesa",
+              "date": "2026-03-04"
+            },
+            {
+              "amount": 72,
+              "note": "Utensilios",
+              "date": "2026-03-11"
+            }
+          ],
+          "paidAt": "2026-03-11"
+        }
+      ],
+      "manualExpenses": [],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 55,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Venda ange",
+          "amount": 420,
+          "person": "ange",
+          "note": "Venda ou comissao avulsa"
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "month": 4,
+      "finalized": false,
+      "templateExpenses": [
+        {
+          "templateName": "Aluguel",
+          "amount": 1960,
+          "paid": true,
+          "paidAt": "2026-04-04"
+        },
+        {
+          "templateName": "Condominio",
+          "amount": 453,
+          "paid": true,
+          "paidAt": "2026-04-07"
+        },
+        {
+          "templateName": "Energia",
+          "amount": 282,
+          "paid": true,
+          "paidAt": "2026-04-11"
+        },
+        {
+          "templateName": "Agua",
+          "amount": 98,
+          "paid": false
+        },
+        {
+          "templateName": "Internet",
+          "amount": 149.9,
+          "paid": true,
+          "paidAt": "2026-04-14"
+        },
+        {
+          "templateName": "Gas",
+          "amount": 78,
+          "paid": false
+        },
+        {
+          "templateName": "Academia mk",
+          "amount": 129.9,
+          "paid": true,
+          "paidAt": "2026-04-05"
+        },
+        {
+          "templateName": "Academia ange",
+          "amount": 119.9,
+          "paid": true,
+          "paidAt": "2026-04-05"
+        },
+        {
+          "templateName": "Seguro carro",
+          "amount": 238,
+          "paid": false,
+          "tags": ["essencial"]
+        },
+        {
+          "templateName": "Nubank mk",
+          "amount": 1253,
+          "paid": false,
+          "tags": ["lazer", "pode_cortar"]
+        },
+        {
+          "templateName": "Nubank ange",
+          "amount": 919,
+          "paid": false
+        },
+        {
+          "templateName": "Digio mk",
+          "amount": 461,
+          "paid": false
+        },
+        {
+          "templateName": "Banco Pan ange",
+          "amount": 287,
+          "paid": false
+        },
+        {
+          "templateName": "Inter casa",
+          "amount": 787,
+          "paid": false
+        },
+        {
+          "templateName": "Emprestimo pessoal",
+          "amount": 420,
+          "paid": true,
+          "paidAt": "2026-04-10",
+          "tags": ["essencial"]
+        },
+        {
+          "templateName": "Financiamento moto",
+          "amount": 690,
+          "paid": true,
+          "paidAt": "2026-04-13",
+          "tags": ["essencial"]
+        },
+        {
+          "templateName": "Notebook studio",
+          "amount": 290,
+          "paid": true,
+          "paidAt": "2026-04-09"
+        },
+        {
+          "templateName": "Reforma cozinha",
+          "amount": 510,
+          "paid": false
+        }
+      ],
+      "variableExpenses": [
+        {
+          "name": "Uber",
+          "paid": true,
+          "tags": ["pode_cortar"],
+          "entries": [
+            {
+              "amount": 23.4,
+              "note": "Trabalho",
+              "date": "2026-04-05"
+            },
+            {
+              "amount": 31.5,
+              "note": "Shopping",
+              "date": "2026-04-12"
+            },
+            {
+              "amount": 31,
+              "note": "Centro",
+              "date": "2026-04-19"
+            }
+          ],
+          "paidAt": "2026-04-19"
+        },
+        {
+          "name": "Mercado",
+          "paid": true,
+          "tags": ["essencial"],
+          "entries": [
+            {
+              "amount": 330,
+              "note": "Compra mensal",
+              "date": "2026-04-05"
+            },
+            {
+              "amount": 100,
+              "note": "Feira",
+              "date": "2026-04-12"
+            },
+            {
+              "amount": 143,
+              "note": "Reposicao",
+              "date": "2026-04-19"
+            }
+          ],
+          "paidAt": "2026-04-19"
+        },
+        {
+          "name": "Delivery",
+          "paid": false,
+          "tags": ["lazer", "pode_cortar"],
+          "entries": [
+            {
+              "amount": 42,
+              "note": "Pizza",
+              "date": "2026-04-05"
+            },
+            {
+              "amount": 68,
+              "note": "Hamburguer",
+              "date": "2026-04-12"
+            },
+            {
+              "amount": 34,
+              "note": "Japones",
+              "date": "2026-04-19"
+            }
+          ]
+        },
+        {
+          "name": "Farmacia",
+          "paid": false,
+          "tags": ["essencial"],
+          "entries": [
+            {
+              "amount": 42,
+              "note": "Remedios",
+              "date": "2026-04-05"
+            },
+            {
+              "amount": 24,
+              "note": "Higiene",
+              "date": "2026-04-12"
+            }
+          ]
+        },
+        {
+          "name": "Combustivel",
+          "paid": true,
+          "tags": ["essencial"],
+          "entries": [
+            {
+              "amount": 160,
+              "note": "Carro",
+              "date": "2026-04-05"
+            },
+            {
+              "amount": 162,
+              "note": "Moto",
+              "date": "2026-04-12"
+            }
+          ],
+          "paidAt": "2026-04-12"
+        },
+        {
+          "name": "Pets",
+          "paid": false,
+          "tags": ["essencial"],
+          "entries": [
+            {
+              "amount": 154,
+              "note": "Racao",
+              "date": "2026-04-05"
+            },
+            {
+              "amount": 98,
+              "note": "Banho",
+              "date": "2026-04-12"
+            }
+          ]
+        },
+        {
+          "name": "Lazer",
+          "paid": false,
+          "tags": ["lazer", "pode_cortar"],
+          "entries": [
+            {
+              "amount": 95,
+              "note": "Cinema",
+              "date": "2026-04-05"
+            },
+            {
+              "amount": 89,
+              "note": "Barzinho",
+              "date": "2026-04-12"
+            }
+          ]
+        },
+        {
+          "name": "Casa",
+          "paid": false,
+          "tags": ["essencial"],
+          "entries": [
+            {
+              "amount": 96,
+              "note": "Limpesa",
+              "date": "2026-04-05"
+            }
+          ]
+        }
+      ],
+      "manualExpenses": [
+        {
+          "name": "Revisao moto",
+          "amount": 420,
+          "category": "variable",
+          "paid": false,
+          "note": "Troca de oleo e freio",
+          "tags": ["essencial"]
+        }
+      ],
+      "incomeEntries": [
+        {
+          "name": "Cashback cartoes",
+          "amount": 73,
+          "person": "casa",
+          "note": "Cashback consolidado do mes"
+        },
+        {
+          "name": "Hora extra mk",
+          "amount": 400,
+          "person": "mk",
+          "note": "Horas extras no projeto principal"
+        },
+        {
+          "name": "Freela landing page",
+          "amount": 1400,
+          "person": "mk",
+          "note": "Projeto avulso entregue no inicio do mes"
+        }
+      ]
+    }
+  ]
+}

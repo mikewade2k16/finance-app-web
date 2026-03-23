@@ -1,0 +1,54 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// Custom Scrollbars
+// Thin, themed scrollbars for Webkit browsers.
+// Firefox uses the `scrollbar-*` properties.
+// ─────────────────────────────────────────────────────────────────────────────
+
+// Global default
+* {
+  // Firefox
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+// Webkit (Chrome, Safari, Edge)
+::-webkit-scrollbar {
+  width: var(--scrollbar-width, 5px);
+  height: var(--scrollbar-width, 5px);
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 99px;
+  transition: background 0.2s;
+
+  &:hover {
+    background: var(--scrollbar-thumb-hover);
+  }
+}
+
+::-webkit-scrollbar-corner {
+  background: var(--scrollbar-track);
+}
+
+// ─── Utility classes ─────────────────────────────────────────────────────────
+
+// Hide scrollbar but keep scrollability
+.scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+// Accent-colored scrollbar (for special containers)
+.scrollbar-accent {
+  scrollbar-color: var(--color-accent) var(--scrollbar-track);
+  &::-webkit-scrollbar-thumb {
+    background: var(--color-accent);
+    &:hover { background: var(--color-accent-hover); }
+  }
+}

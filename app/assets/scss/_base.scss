@@ -1,0 +1,155 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// Base styles — usa CSS variables para que os temas funcionem automaticamente
+// ─────────────────────────────────────────────────────────────────────────────
+
+html {
+  color-scheme: dark;
+
+  &[data-theme="light"]     { color-scheme: light; }
+  &[data-theme="retro"]     { color-scheme: light; }
+  &[data-theme="matrix"]    { color-scheme: dark; }
+  &[data-theme="cyberpunk"] { color-scheme: dark; }
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.2s ease;
+}
+
+// Smooth transition ao trocar tema
+.theme-transition * {
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.15s ease,
+    box-shadow 0.25s ease !important;
+}
+
+// Matrix: CRT monospace font + scanline effect
+[data-theme="matrix"] body {
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+// Retro: serif/warm typography, tudo quadrado (border-radius = 0)
+[data-theme="retro"] body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+[data-theme="retro"] code,
+[data-theme="retro"] .font-mono {
+  font-family: 'Courier New', monospace;
+}
+// Retro: zero border-radius em todos os elementos — estética vintage quadrada
+[data-theme="retro"] * {
+  border-radius: 0 !important;
+}
+
+// ── Cyberpunk special effects ────────────────────────────────────────────────
+
+// Neon border pulse on cards (magenta ↔ cyan)
+@keyframes cpBorderPulse {
+  0%, 100% {
+    border-color: rgba(255, 43, 214, 0.6);
+    box-shadow:
+      0 0 8px rgba(255, 43, 214, 0.3),
+      inset 0 0 12px rgba(255, 43, 214, 0.03);
+  }
+  50% {
+    border-color: rgba(0, 229, 255, 0.5);
+    box-shadow:
+      0 0 8px rgba(0, 229, 255, 0.25),
+      inset 0 0 12px rgba(0, 229, 255, 0.03);
+  }
+}
+
+// Subtle text flicker (simulates CRT/neon instability)
+@keyframes cpFlicker {
+  0%, 89%, 91%, 94%, 100% { opacity: 1; }
+  90%                      { opacity: 0.88; }
+  92%                      { opacity: 0.94; }
+  93%                      { opacity: 0.82; }
+}
+
+// Glow scanline sweep (decorative top border animation)
+@keyframes cpScan {
+  0%   { background-position: 0 -100%; }
+  100% { background-position: 0 200%; }
+}
+
+[data-theme="cyberpunk"] {
+  // Cards get animated neon borders
+  .card {
+    border-width: 1px;
+    animation: cpBorderPulse 5s ease-in-out infinite;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow:
+        0 0 24px rgba(255, 43, 214, 0.5),
+        0 0 60px rgba(0, 229, 255, 0.15),
+        0 12px 40px rgba(0, 0, 0, 0.8);
+      animation-play-state: paused;
+      border-color: var(--color-accent);
+    }
+  }
+
+  // Small cards too
+  .card-sm {
+    border-width: 1px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.3s ease;
+
+    &:hover {
+      border-color: var(--color-accent);
+      box-shadow: 0 0 16px rgba(255, 43, 214, 0.4);
+      transform: translateY(-1px);
+    }
+  }
+
+  // Buttons glow on hover
+  .btn-primary {
+    box-shadow: 0 0 12px rgba(255, 43, 214, 0.3);
+
+    &:hover {
+      box-shadow: 0 0 24px rgba(255, 43, 214, 0.6), 0 0 48px rgba(255, 43, 214, 0.2);
+    }
+  }
+
+  // Accent text gets a glow
+  .s-accent {
+    text-shadow: 0 0 8px rgba(255, 43, 214, 0.5);
+  }
+
+  // Headings flicker subtly
+  h1, h2 {
+    animation: cpFlicker 12s infinite;
+  }
+
+  // Inputs get neon focus
+  .input:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 1px var(--color-accent), 0 0 12px rgba(255, 43, 214, 0.3);
+  }
+
+  // Modal dialog gets neon border
+  .modal-dialog {
+    border-color: var(--color-accent);
+    box-shadow:
+      0 0 30px rgba(255, 43, 214, 0.3),
+      0 0 60px rgba(0, 229, 255, 0.1),
+      0 20px 60px rgba(0, 0, 0, 0.9);
+  }
+
+  // Sidebar neon right edge
+  aside {
+    border-color: rgba(255, 43, 214, 0.25) !important;
+    box-shadow: 4px 0 30px rgba(255, 43, 214, 0.1);
+  }
+}
+
+// ── Utilities de glow ────────────────────────────────────────────────────────
+.glow      { box-shadow: var(--shadow-glow); }
+.glow-text { text-shadow: 0 0 10px var(--color-accent-glow); }

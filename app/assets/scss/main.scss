@@ -1,0 +1,375 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// Main SCSS Entry Point
+// Regra SCSS: todos os @use devem vir ANTES de qualquer outra regra.
+// ─────────────────────────────────────────────────────────────────────────────
+
+@use 'tokens';
+@use 'scrollbars';
+@use 'base';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+// ─── Semantic component classes ───────────────────────────────────────────────
+// Usam CSS variables — mudam automaticamente com o tema.
+// Regra: NÃO usar classes de cor do Tailwind (bg-gray-*, text-gray-*, border-gray-*).
+// Usar apenas classes de LAYOUT do Tailwind (flex, grid, p-*, m-*, w-*, etc.)
+// ─────────────────────────────────────────────────────────────────────────────
+
+@layer components {
+  // ── Superfícies ──────────────────────────────────────────────────────────
+  .card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 1rem;
+  }
+  .card-sm {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: 0.75rem;
+  }
+
+  // ── Botões ────────────────────────────────────────────────────────────────
+  .btn {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg font-medium text-sm transition-all duration-150 cursor-pointer;
+  }
+  .btn-primary {
+    @apply btn;
+    background-color: var(--color-accent);
+    color: #fff;
+    &:hover  { background-color: var(--color-accent-hover); }
+    &:disabled { opacity: 0.4; cursor: not-allowed; }
+  }
+  .btn-ghost {
+    @apply btn;
+    background-color: transparent;
+    color: var(--color-text-muted);
+    &:hover {
+      background-color: var(--color-surface-2);
+      color: var(--color-text);
+    }
+  }
+  .btn-danger {
+    @apply btn;
+    background-color: transparent;
+    color: var(--color-danger);
+    &:hover { background-color: rgba(239,68,68,0.1); }
+  }
+
+  // ── Inputs ────────────────────────────────────────────────────────────────
+  .input {
+    background-color: var(--color-surface-2);
+    border: 1px solid var(--color-border-2);
+    border-radius: var(--radius-sm);
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    color: var(--color-text);
+    width: 100%;
+    outline: none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+    &::placeholder { color: var(--color-text-faint); }
+    &:focus {
+      border-color: var(--color-accent);
+      box-shadow: 0 0 0 2px var(--color-accent-dim);
+    }
+  }
+  .label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    margin-bottom: 0.25rem;
+  }
+
+  // ── Modal backdrop + dialog ───────────────────────────────────────────────
+  // Estrutura: .modal-backdrop > .modal-center > .modal-dialog
+  // overflow-y-auto no backdrop, NÃO no dialog (resolve dropdown clip)
+  // margin:0 !important → corrige space-y-* que adiciona margin-top em filhos fixed
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    margin: 0 !important;          // override space-y siblings
+    overflow-y: auto;
+    background-color: var(--color-overlay);
+    backdrop-filter: blur(4px);
+  }
+  .modal-center {
+    display: flex;
+    min-height: 100%;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+  .modal-dialog {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border-2);
+    border-radius: var(--radius-xl);
+    width: 100%;
+    box-shadow: var(--shadow-lg);
+  }
+  .modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem 1.25rem 1rem;
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-text);
+    font-size: 1.125rem;
+    font-weight: 600;
+  }
+  .modal-body {
+    padding: 1.25rem;
+  }
+
+  // ── Toggle switch ─────────────────────────────────────────────────────────
+  .toggle {
+    @apply relative flex-shrink-0 cursor-pointer;
+    width: 2.5rem;
+    height: 1.25rem;
+    border-radius: 9999px;
+    background-color: var(--color-surface-3);
+    border: none;
+    transition: background-color 0.2s;
+    &.active { background-color: var(--color-accent); }
+    .toggle-thumb {
+      position: absolute;
+      top: 0.125rem;
+      width: 1rem;
+      height: 1rem;
+      border-radius: 9999px;
+      background-color: #fff;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+      transition: transform 0.2s;
+      transform: translateX(0.125rem);
+    }
+    &.active .toggle-thumb { transform: translateX(1.375rem); }
+  }
+
+  // ── Badge / chip ──────────────────────────────────────────────────────────
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium;
+    background-color: var(--color-surface-2);
+    color: var(--color-text-muted);
+    border: 1px solid var(--color-border);
+  }
+  .badge-count {
+    @apply badge;
+    font-size: 0.65rem;
+    padding: 0.125rem 0.4rem;
+  }
+}
+
+// ─── Semantic utility classes (usadas inline nos templates) ───────────────────
+@layer utilities {
+  // Backgrounds
+  .s-bg       { background-color: var(--color-bg); }
+  .s-surface  { background-color: var(--color-surface); }
+  .s-surface-2 { background-color: var(--color-surface-2); }
+  .s-surface-3 { background-color: var(--color-surface-3); }
+
+  // Hover backgrounds
+  .hover\:s-surface-2:hover  { background-color: var(--color-surface-2); }
+  .hover\:s-surface-3:hover  { background-color: var(--color-surface-3); }
+
+  // Hover text colors
+  .hover\:s-text:hover    { color: var(--color-text); }
+  .hover\:s-muted:hover   { color: var(--color-text-muted); }
+  .hover\:s-accent:hover  { color: var(--color-accent); }
+  .hover\:s-danger:hover  { color: var(--color-danger); }
+
+  // Borders
+  .s-border   { border-color: var(--color-border); }
+  .s-border-2 { border-color: var(--color-border-2); }
+
+  // Text
+  .s-text     { color: var(--color-text); }
+  .s-text-2   { color: var(--color-text-2); }
+  .s-muted    { color: var(--color-text-muted); }
+  .s-faint    { color: var(--color-text-faint); }
+  .s-accent   { color: var(--color-accent); }
+
+  // Semantic states
+  .s-success  { color: var(--color-success); }
+  .s-danger   { color: var(--color-danger); }
+  .s-warning  { color: var(--color-warning); }
+
+  // Category text colors
+  .c-cards    { color: var(--color-cards); }
+  .c-fixed    { color: var(--color-fixed); }
+  .c-loans    { color: var(--color-loans); }
+  .c-variable { color: var(--color-variable); }
+
+  // Category border colors
+  .bc-cards    { border-color: var(--color-cards); }
+  .bc-fixed    { border-color: var(--color-fixed); }
+  .bc-loans    { border-color: var(--color-loans); }
+  .bc-variable { border-color: var(--color-variable); }
+
+  // Soft semantic surfaces
+  .soft-accent {
+    background-color: color-mix(in srgb, var(--color-accent) 8%, var(--color-surface));
+    border: 1px solid color-mix(in srgb, var(--color-accent) 28%, var(--color-border));
+    color: var(--color-accent);
+  }
+  .soft-success {
+    background-color: color-mix(in srgb, var(--color-success) 8%, var(--color-surface));
+    border: 1px solid color-mix(in srgb, var(--color-success) 28%, var(--color-border));
+    color: var(--color-success);
+  }
+  .soft-warning {
+    background-color: color-mix(in srgb, var(--color-warning) 8%, var(--color-surface));
+    border: 1px solid color-mix(in srgb, var(--color-warning) 28%, var(--color-border));
+    color: var(--color-warning);
+  }
+  .soft-danger {
+    background-color: color-mix(in srgb, var(--color-danger) 8%, var(--color-surface));
+    border: 1px solid color-mix(in srgb, var(--color-danger) 28%, var(--color-border));
+    color: var(--color-danger);
+  }
+  .soft-fixed {
+    background-color: color-mix(in srgb, var(--color-fixed) 8%, var(--color-surface));
+    border: 1px solid color-mix(in srgb, var(--color-fixed) 28%, var(--color-border));
+    color: var(--color-fixed);
+  }
+  .soft-cards {
+    background-color: color-mix(in srgb, var(--color-cards) 8%, var(--color-surface));
+    border: 1px solid color-mix(in srgb, var(--color-cards) 28%, var(--color-border));
+    color: var(--color-cards);
+  }
+  .soft-loans {
+    background-color: color-mix(in srgb, var(--color-loans) 8%, var(--color-surface));
+    border: 1px solid color-mix(in srgb, var(--color-loans) 28%, var(--color-border));
+    color: var(--color-loans);
+  }
+  .soft-muted {
+    background-color: color-mix(in srgb, var(--color-surface-2) 45%, transparent);
+    border: 1px dashed var(--color-border);
+    color: var(--color-text-faint);
+  }
+  .soft-muted-strong {
+    background-color: color-mix(in srgb, var(--color-surface-2) 70%, transparent);
+    border: 1px dashed var(--color-border);
+    color: var(--color-text-muted);
+  }
+  .soft-accent-subtle {
+    background-color: color-mix(in srgb, var(--color-accent) 7%, var(--color-surface));
+    border: 1px solid color-mix(in srgb, var(--color-accent) 35%, var(--color-border));
+  }
+  .surface-panel {
+    background-color: var(--color-surface-2);
+    border: 1px solid var(--color-border);
+  }
+
+  // Semantic dots
+  .dot-fixed    { background-color: var(--color-fixed); }
+  .dot-cards    { background-color: var(--color-cards); }
+  .dot-loans    { background-color: var(--color-loans); }
+  .dot-success  { background-color: var(--color-success); }
+  .dot-warning  { background-color: var(--color-warning); }
+  .dot-danger   { background-color: var(--color-danger); }
+  .dot-accent   { background-color: var(--color-accent); }
+}
+
+// ─── Panel layout (CSS Grid) ──────────────────────────────────────────────────
+// Fora de @layer para garantir inclusão e não sofrer tree-shaking.
+// Estrutura: .panel > .panel-sidebar + .panel-main > .panel-header + .panel-content
+// Variantes: .panel--sidebar-right, .panel--topbar
+
+.panel {
+  display: grid;
+  height: 100vh;
+  overflow: hidden;
+  grid-template-columns: 240px 1fr;
+  grid-template-areas: "sidebar main";
+}
+
+@media (max-width: 1023px) {
+  .panel {
+    grid-template-columns: 1fr;
+    grid-template-areas: "main";
+  }
+}
+
+.panel-sidebar {
+  grid-area: sidebar;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+@media (max-width: 1023px) {
+  .panel-sidebar {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 40;
+    width: 240px;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-in-out;
+  }
+  .panel-sidebar.is-open {
+    transform: translateX(0);
+  }
+}
+
+.panel-main {
+  grid-area: main;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.panel-header {
+  flex-shrink: 0;
+}
+
+.panel-content {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+// Variante: sidebar à direita
+.panel--sidebar-right {
+  grid-template-columns: 1fr 240px;
+  grid-template-areas: "main sidebar";
+}
+
+@media (max-width: 1023px) {
+  .panel--sidebar-right .panel-sidebar {
+    left: auto;
+    right: 0;
+    transform: translateX(100%);
+  }
+  .panel--sidebar-right .panel-sidebar.is-open {
+    transform: translateX(0);
+  }
+}
+
+// Variante: sidebar como topbar horizontal
+.panel--topbar {
+  grid-template-columns: 1fr;
+  grid-template-rows: auto 1fr;
+  grid-template-areas: "sidebar" "main";
+}
+
+.panel--topbar .panel-sidebar {
+  height: auto;
+  width: 100%;
+  overflow-y: visible;
+}
+
+@media (max-width: 1023px) {
+  .panel--topbar .panel-sidebar {
+    position: static;
+    transform: none;
+  }
+}

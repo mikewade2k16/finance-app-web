@@ -1,0 +1,268 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// Design Tokens — CSS Custom Properties per theme
+// Usage: var(--color-bg), var(--color-accent), etc.
+//
+// Themes: dark | light | retro (vintage) | matrix (CRT green) | cyberpunk
+// Applied via: <html data-theme="dark|light|retro|matrix|cyberpunk">
+// Default (no attribute) = dark
+// ─────────────────────────────────────────────────────────────────────────────
+
+// ── DARK ─────────────────────────────────────────────────────────────────────
+:root,
+[data-theme="dark"] {
+  // Backgrounds (github-dark inspired from example.md)
+  --color-bg:           #0D1117;
+  --color-surface:      #161B22;
+  --color-surface-2:    #1F2630;
+  --color-surface-3:    #2D3748;
+  --color-overlay:      rgba(0, 0, 0, 0.75);
+
+  // Borders
+  --color-border:       #21262D;
+  --color-border-2:     #30363D;
+
+  // Text
+  --color-text:         #F0F6FC;
+  --color-text-2:       #C9D1D9;
+  --color-text-muted:   #8B949E;
+  --color-text-faint:   #484F58;
+
+  // Accent — blue/electric (from example.md: #4F8CFF)
+  --color-accent:       #4F8CFF;
+  --color-accent-hover: #7FB3FF;
+  --color-accent-dim:   rgba(79, 140, 255, 0.12);
+  --color-accent-glow:  rgba(79, 140, 255, 0.3);
+
+  // Categories
+  --color-cards:        #3b82f6;
+  --color-fixed:        #a855f7;
+  --color-loans:        #f97316;
+  --color-variable:     #22c55e;
+
+  // Semantic
+  --color-success:      #22c55e;
+  --color-warning:      #eab308;
+  --color-danger:       #ef4444;
+
+  // Scrollbars
+  --scrollbar-width:    5px;
+  --scrollbar-track:    #161B22;
+  --scrollbar-thumb:    #2D3748;
+  --scrollbar-thumb-hover: #4b5563;
+
+  // Shadows
+  --shadow-sm:          0 1px 3px rgba(0,0,0,0.5);
+  --shadow-md:          0 4px 16px rgba(0,0,0,0.6);
+  --shadow-lg:          0 8px 32px rgba(0,0,0,0.7);
+  --shadow-glow:        0 0 20px var(--color-accent-glow);
+
+  // Misc
+  --radius-sm:          8px;
+  --radius-md:          12px;
+  --radius-lg:          16px;
+  --radius-xl:          20px;
+}
+
+// ── LIGHT ────────────────────────────────────────────────────────────────────
+[data-theme="light"] {
+  --color-bg:           #F8FAFC;
+  --color-surface:      #FFFFFF;
+  --color-surface-2:    #EEF2F7;
+  --color-surface-3:    #E2E8F0;
+  --color-overlay:      rgba(0, 0, 0, 0.4);
+
+  --color-border:       #DCE3EC;
+  --color-border-2:     #C8D3DE;
+
+  --color-text:         #0F172A;
+  --color-text-2:       #1E293B;
+  --color-text-muted:   #64748B;
+  --color-text-faint:   #94A3B8;
+
+  --color-accent:       #2563EB;
+  --color-accent-hover: #1D4ED8;
+  --color-accent-dim:   rgba(37, 99, 235, 0.08);
+  --color-accent-glow:  rgba(37, 99, 235, 0.2);
+
+  --color-cards:        #2563eb;
+  --color-fixed:        #7C3AED;
+  --color-loans:        #ea580c;
+  --color-variable:     #16a34a;
+
+  --color-success:      #16a34a;
+  --color-warning:      #ca8a04;
+  --color-danger:       #dc2626;
+
+  --scrollbar-track:    #E2E8F0;
+  --scrollbar-thumb:    #94A3B8;
+  --scrollbar-thumb-hover: #64748B;
+
+  --shadow-sm:          0 1px 3px rgba(0,0,0,0.07);
+  --shadow-md:          0 4px 16px rgba(0,0,0,0.1);
+  --shadow-lg:          0 8px 32px rgba(0,0,0,0.12);
+  --shadow-glow:        0 0 20px var(--color-accent-glow);
+}
+
+// ── RETRO (Vintage warm — NO gradients, flat earthy palette) ─────────────────
+[data-theme="retro"] {
+  --color-bg:           #F5E9D3;
+  --color-surface:      #EAD7B7;
+  --color-surface-2:    #DCC3A1;
+  --color-surface-3:    #C9A87C;
+  --color-overlay:      rgba(59, 42, 31, 0.6);
+
+  --color-border:       #B89B7A;
+  --color-border-2:     #A08560;
+
+  --color-text:         #3B2A1F;
+  --color-text-2:       #4A3728;
+  --color-text-muted:   #6F5A46;
+  --color-text-faint:   #8A7060;
+
+  --color-accent:       #B56A3C;
+  --color-accent-hover: #C77B4A;
+  --color-accent-dim:   rgba(181, 106, 60, 0.15);
+  --color-accent-glow:  rgba(181, 106, 60, 0.25);
+
+  --color-cards:        #8A5A44;
+  --color-fixed:        #6E6A3B;
+  --color-loans:        #7A3B2E;
+  --color-variable:     #4A7A3B;
+
+  --color-success:      #4A7A3B;
+  --color-warning:      #B56A3C;
+  --color-danger:       #7A3B2E;
+
+  // Retro: sem arredondamentos
+  --radius-sm:          0px;
+  --radius-md:          0px;
+  --radius-lg:          0px;
+  --radius-xl:          0px;
+
+  --scrollbar-track:    #DCC3A1;
+  --scrollbar-thumb:    #B89B7A;
+  --scrollbar-thumb-hover: #8A5A44;
+
+  --shadow-sm:          0 1px 3px rgba(59,42,31,0.15);
+  --shadow-md:          0 4px 16px rgba(59,42,31,0.2);
+  --shadow-lg:          0 8px 32px rgba(59,42,31,0.25);
+  --shadow-glow:        0 0 15px rgba(181,106,60,0.2);
+}
+
+// ── MATRIX (CRT terminal green — ex-retro) ───────────────────────────────────
+[data-theme="matrix"] {
+  --color-bg:           #030800;
+  --color-surface:      #071200;
+  --color-surface-2:    #0d1f00;
+  --color-surface-3:    #163300;
+  --color-overlay:      rgba(0, 8, 0, 0.88);
+
+  --color-border:       #1a3300;
+  --color-border-2:     #254d00;
+
+  --color-text:         #00e040;
+  --color-text-2:       #00cc36;
+  --color-text-muted:   #009926;
+  --color-text-faint:   #005c17;
+
+  --color-accent:       #00ff41;
+  --color-accent-hover: #33ff66;
+  --color-accent-dim:   rgba(0, 255, 65, 0.12);
+  --color-accent-glow:  rgba(0, 255, 65, 0.35);
+
+  --color-cards:        #00cfff;
+  --color-fixed:        #aaff00;
+  --color-loans:        #ffaa00;
+  --color-variable:     #00ff41;
+
+  --color-success:      #00ff41;
+  --color-warning:      #ffcc00;
+  --color-danger:       #ff3300;
+
+  --scrollbar-track:    #071200;
+  --scrollbar-thumb:    #1a3300;
+  --scrollbar-thumb-hover: #00ff41;
+
+  --shadow-sm:          0 1px 3px rgba(0,255,65,0.15);
+  --shadow-md:          0 4px 16px rgba(0,255,65,0.2);
+  --shadow-lg:          0 8px 32px rgba(0,255,65,0.25);
+  --shadow-glow:        0 0 25px rgba(0,255,65,0.5), 0 0 60px rgba(0,255,65,0.15);
+}
+
+// ── CUSTOM (user-defined — values injected via JS inline styles, these are fallbacks)
+[data-theme="custom"] {
+  // Fallbacks match dark theme; real values come from inline styles set by theme store
+  --color-bg:           #0D1117;
+  --color-surface:      #161B22;
+  --color-surface-2:    #1F2630;
+  --color-surface-3:    #2D3748;
+  --color-overlay:      rgba(0, 0, 0, 0.75);
+  --color-border:       #21262D;
+  --color-border-2:     #30363D;
+  --color-text:         #F0F6FC;
+  --color-text-2:       #C9D1D9;
+  --color-text-muted:   #8B949E;
+  --color-text-faint:   #484F58;
+  --color-accent:       #4F8CFF;
+  --color-accent-hover: #7FB3FF;
+  --color-accent-dim:   rgba(79, 140, 255, 0.12);
+  --color-accent-glow:  rgba(79, 140, 255, 0.3);
+  --color-cards:        #3b82f6;
+  --color-fixed:        #a855f7;
+  --color-loans:        #f97316;
+  --color-variable:     #22c55e;
+  --color-success:      #22c55e;
+  --color-warning:      #eab308;
+  --color-danger:       #ef4444;
+  --scrollbar-track:    #161B22;
+  --scrollbar-thumb:    #2D3748;
+  --scrollbar-thumb-hover: #4b5563;
+  --shadow-sm:          0 1px 3px rgba(0,0,0,0.5);
+  --shadow-md:          0 4px 16px rgba(0,0,0,0.6);
+  --shadow-lg:          0 8px 32px rgba(0,0,0,0.7);
+  --shadow-glow:        0 0 20px var(--color-accent-glow);
+}
+
+// ── CYBERPUNK (neon, overhauled from example.md) ─────────────────────────────
+[data-theme="cyberpunk"] {
+  --color-bg:           #09090F;
+  --color-surface:      #11131A;
+  --color-surface-2:    #191C26;
+  --color-surface-3:    #212535;
+  --color-overlay:      rgba(9, 9, 15, 0.9);
+
+  --color-border:       #2A2F45;
+  --color-border-2:     #363D5A;
+
+  --color-text:         #F4F7FF;
+  --color-text-2:       #C8D0F0;
+  --color-text-muted:   #7A83A8;
+  --color-text-faint:   #454D72;
+
+  // Primary neon: hot magenta
+  --color-accent:       #FF2BD6;
+  --color-accent-hover: #FF5DE5;
+  --color-accent-dim:   rgba(255, 43, 214, 0.12);
+  --color-accent-glow:  rgba(255, 43, 214, 0.5);
+
+  // Secondary neon: cyan
+  --color-secondary:    #00E5FF;
+
+  --color-cards:        #00E5FF;    // cyan
+  --color-fixed:        #8B5CF6;    // violet
+  --color-loans:        #FF6B35;    // hot orange
+  --color-variable:     #00FFA3;    // neon green
+
+  --color-success:      #00FFA3;
+  --color-warning:      #FFE600;
+  --color-danger:       #FF0044;
+
+  --scrollbar-track:    #11131A;
+  --scrollbar-thumb:    #2A2F45;
+  --scrollbar-thumb-hover: #FF2BD6;
+
+  --shadow-sm:          0 1px 3px rgba(255,43,214,0.1);
+  --shadow-md:          0 4px 20px rgba(255,43,214,0.15);
+  --shadow-lg:          0 8px 40px rgba(255,43,214,0.2), 0 0 80px rgba(0,229,255,0.05);
+  --shadow-glow:        0 0 20px rgba(255,43,214,0.7), 0 0 60px rgba(0,229,255,0.2);
+}
