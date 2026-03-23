@@ -121,6 +121,27 @@ Componentes existentes:
 >
 > Isso evita perder contexto em fases que espalham comportamento por `/settings`, dashboard, `/budget`, `/month` e outras telas existentes.
 
+### 12. Componentizacao guiada por semantica e reuso
+> Toda refatoracao visual deve seguir o documento [docs/componentizacao.md](docs/componentizacao.md).
+> A regra e:
+> - toda estrutura nova precisa de classe semantica no HTML e no SCSS
+> - toda repeticao de UI relevante vira componente
+> - componentes especificos nascem em `app/components/<pagina>/`
+> - componentes globais so aparecem quando o reuso for real em mais de uma tela
+> - botoes e cards usam token visual existente (`btn-*`, `card`, `surface-panel`) com classe semantica do contexto
+>
+> Pagina de referencia inicial: `/planning`
+
+### 13. Compact-first
+> Toda tela e componente novo deve buscar densidade alta com leitura preservada.
+> A regra e reduzir espaco desperdicado para evitar rolagem desnecessaria, sem deixar a UI apertada.
+>
+> Prioridades:
+> - preferir `card-sm` e `surface-panel` em telas densas
+> - reduzir gaps, paddings e alturas sobrando antes de criar novas secoes
+> - manter negative space so onde ele melhora hierarquia
+> - toolbar, filtros, legendas, cards de resumo e grids devem nascer compactos por padrao
+
 ## Modelo de Dados
 
 ### Card
